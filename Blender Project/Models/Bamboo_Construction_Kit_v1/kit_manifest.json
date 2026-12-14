@@ -1,0 +1,264 @@
+{
+  "status": "PASS",
+  "blender_version": "5.3.1",
+  "asset_families": 6,
+  "mesh_variants": 18,
+  "assets": [
+    {
+      "name": "ARC_Bamboo_Straight_LOD0",
+      "family": "Straight",
+      "lod": 0,
+      "triangles": 404,
+      "budget": 500,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Green"
+    },
+    {
+      "name": "ARC_Bamboo_Curved_LOD0",
+      "family": "Curved",
+      "lod": 0,
+      "triangles": 404,
+      "budget": 600,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_Column_LOD0",
+      "family": "Column",
+      "lod": 0,
+      "triangles": 404,
+      "budget": 600,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_Railing_LOD0",
+      "family": "Railing",
+      "lod": 0,
+      "triangles": 234,
+      "budget": 250,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Weathered"
+    },
+    {
+      "name": "ARC_Bamboo_CrossBrace_LOD0",
+      "family": "CrossBrace",
+      "lod": 0,
+      "triangles": 1616,
+      "budget": 1800,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_RopeJoint_LOD0",
+      "family": "RopeJoint",
+      "lod": 0,
+      "triangles": 440,
+      "budget": 500,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Natural_Rope"
+    },
+    {
+      "name": "ARC_Bamboo_Straight_LOD1",
+      "family": "Straight",
+      "lod": 1,
+      "triangles": 108,
+      "budget": 500,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Green"
+    },
+    {
+      "name": "ARC_Bamboo_Curved_LOD1",
+      "family": "Curved",
+      "lod": 1,
+      "triangles": 108,
+      "budget": 600,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_Column_LOD1",
+      "family": "Column",
+      "lod": 1,
+      "triangles": 108,
+      "budget": 600,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_Railing_LOD1",
+      "family": "Railing",
+      "lod": 1,
+      "triangles": 94,
+      "budget": 250,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Weathered"
+    },
+    {
+      "name": "ARC_Bamboo_CrossBrace_LOD1",
+      "family": "CrossBrace",
+      "lod": 1,
+      "triangles": 432,
+      "budget": 1800,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_RopeJoint_LOD1",
+      "family": "RopeJoint",
+      "lod": 1,
+      "triangles": 246,
+      "budget": 500,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Natural_Rope"
+    },
+    {
+      "name": "ARC_Bamboo_Straight_LOD2",
+      "family": "Straight",
+      "lod": 2,
+      "triangles": 20,
+      "budget": 500,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Green"
+    },
+    {
+      "name": "ARC_Bamboo_Curved_LOD2",
+      "family": "Curved",
+      "lod": 2,
+      "triangles": 44,
+      "budget": 600,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_Column_LOD2",
+      "family": "Column",
+      "lod": 2,
+      "triangles": 20,
+      "budget": 600,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_Railing_LOD2",
+      "family": "Railing",
+      "lod": 2,
+      "triangles": 20,
+      "budget": 250,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Weathered"
+    },
+    {
+      "name": "ARC_Bamboo_CrossBrace_LOD2",
+      "family": "CrossBrace",
+      "lod": 2,
+      "triangles": 80,
+      "budget": 1800,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Bamboo_Golden"
+    },
+    {
+      "name": "ARC_Bamboo_RopeJoint_LOD2",
+      "family": "RopeJoint",
+      "lod": 2,
+      "triangles": 100,
+      "budget": 500,
+      "fbx_roundtrip": "PASS",
+      "material": "MAT_Natural_Rope"
+    }
+  ],
+  "files": {
+    "ARC_Bamboo_Column_LOD0.fbx": {
+      "bytes": 206908,
+      "sha256": "62dad96095548849c99e15aa40075c3431001524d9346626833120c56b613fe4"
+    },
+    "ARC_Bamboo_Column_LOD1.fbx": {
+      "bytes": 201500,
+      "sha256": "b22dce1054444d7265540ae9f24c6597c52911a95fa5f56696daf888ffa09ef3"
+    },
+    "ARC_Bamboo_Column_LOD2.fbx": {
+      "bytes": 199948,
+      "sha256": "af6072792b32abb4a3457a41af0c99a95a11ae02af4765746aba2010b43f67de"
+    },
+    "ARC_Bamboo_CrossBrace_LOD0.fbx": {
+      "bytes": 227564,
+      "sha256": "78e19a699158698b3c2363654e2e2e16cdbb81077932706b9fd2fba917c2c9d9"
+    },
+    "ARC_Bamboo_CrossBrace_LOD1.fbx": {
+      "bytes": 206908,
+      "sha256": "548a7abc65b144d636846c03abbcf1171bb99b384c8a9a6b91ec7a4fc64caaaa"
+    },
+    "ARC_Bamboo_CrossBrace_LOD2.fbx": {
+      "bytes": 200956,
+      "sha256": "19666795840383b0aaaa3465268ec6995883d822d572eeece68cddae3923ae81"
+    },
+    "ARC_Bamboo_Curved_LOD0.fbx": {
+      "bytes": 207772,
+      "sha256": "59279ff34cab9af57017388d0a4373a495ca4a35de2ea4b751268e7fa11b6b4f"
+    },
+    "ARC_Bamboo_Curved_LOD1.fbx": {
+      "bytes": 201820,
+      "sha256": "161bc7ea5a2ccf3cf1c51902977ff23ce870085ba3783c083b4a7b95d83207ae"
+    },
+    "ARC_Bamboo_Curved_LOD2.fbx": {
+      "bytes": 200508,
+      "sha256": "0b4b45eac9bcccbccfec3ebc5fad573249010c07d1f4694bfb6150cc14a41e16"
+    },
+    "ARC_Bamboo_Railing_LOD0.fbx": {
+      "bytes": 185788,
+      "sha256": "529e99cc795550f1567f6f93bec817037ff165045f54e8f7f91d49c844760ae2"
+    },
+    "ARC_Bamboo_Railing_LOD1.fbx": {
+      "bytes": 183020,
+      "sha256": "d2e6c074f44078a304e63cb2b757f27228a949925977f53ccdd62fc417bcd40f"
+    },
+    "ARC_Bamboo_Railing_LOD2.fbx": {
+      "bytes": 181500,
+      "sha256": "76543c95f55c59091a5d8bf2d8f81e4db44e144ab49541ed4a1fb8664b42b952"
+    },
+    "ARC_Bamboo_RopeJoint_LOD0.fbx": {
+      "bytes": 23148,
+      "sha256": "befb633c5d4ac0464b06e16514ca2f06f4177517bb14a6083c1482de2ee2c4a9"
+    },
+    "ARC_Bamboo_RopeJoint_LOD1.fbx": {
+      "bytes": 19756,
+      "sha256": "6d9a0432d89ba711bb05f9aeb39a61ad2728ebb4ac2a80c205ebb916b91d62e7"
+    },
+    "ARC_Bamboo_RopeJoint_LOD2.fbx": {
+      "bytes": 16844,
+      "sha256": "63416accf8d11b10bed467db9048c1579f772813facf9633214e32ab1bc64e6f"
+    },
+    "ARC_Bamboo_Straight_LOD0.fbx": {
+      "bytes": 178076,
+      "sha256": "5e736d87701562e4dc9017740cc4dd6e30da25255bd64bce2bb6ecf2d2f1dba8"
+    },
+    "ARC_Bamboo_Straight_LOD1.fbx": {
+      "bytes": 172732,
+      "sha256": "e2ccb730fe94d08403cdf3dea3010a4c3219ed3d3ee4e00d109ccb12f21cb751"
+    },
+    "ARC_Bamboo_Straight_LOD2.fbx": {
+      "bytes": 171132,
+      "sha256": "9b2eccb099fd6ac174c607f74e8f345d0b031ca7ea24f91cf40d6ba2a38061d7"
+    },
+    "Bamboo_Construction_Kit.blend": {
+      "bytes": 1014421,
+      "sha256": "60fb01c03c64483361dd3cccf736a729584c6a064eef14b6948246be43966a11"
+    },
+    "Bamboo_Kit_Preview.png": {
+      "bytes": 704512,
+      "sha256": "3517a6f1cdf02357438cdab26d9b8bef971686fc47785809765d301705deabe8"
+    },
+    "TEX_Bamboo_Golden.png": {
+      "bytes": 181048,
+      "sha256": "ff9a3cab465577f9e13535b1b53bbd4d075493026b776216cfb2a872391ce666"
+    },
+    "TEX_Bamboo_Green.png": {
+      "bytes": 152234,
+      "sha256": "2f514773fcd1bb45f0c6cf061b193dfc03e35fb1f246b7367a69589206a4ccf3"
+    },
+    "TEX_Bamboo_Weathered.png": {
+      "bytes": 162573,
+      "sha256": "d1bb8a0c67b3ce054f9b42a9326382a9ede856d775f14cff9243bb9483d094ab"
+    }
+  }
+}

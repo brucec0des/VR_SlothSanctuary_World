@@ -1,0 +1,62 @@
+{
+  "project": "Sloth Sanctuary",
+  "version": "1.0.0",
+  "status": "initial_provisional_budgets",
+  "minimum_headset": "Meta Quest 2",
+  "supported_headsets": [
+    "Meta Quest 2",
+    "Meta Quest 3"
+  ],
+  "target_fps": 72,
+  "frame_budget_ms": 13.88888888888889,
+  "world_triangle_target": {
+    "lower": 250000,
+    "upper": 350000
+  },
+  "texture_memory_target_mib": 256,
+  "combined_bundle_target_mb": 300,
+  "texture_resolution": {
+    "standard": [
+      512,
+      1024
+    ],
+    "exception_max": 2048
+  },
+  "units": "meters",
+  "lighting": "baked_first",
+  "collision": "simplified_separate_geometry",
+  "asset_prefixes": {
+    "ARC": "Architecture",
+    "VEG": "Vegetation",
+    "ENV": "Environment",
+    "FUR": "Furniture",
+    "INT": "Interactive objects",
+    "PRP": "Decorative props",
+    "COL": "Collision meshes",
+    "MAT": "Materials",
+    "TEX": "Textures",
+    "FX": "Visual effects",
+    "AUD": "Audio"
+  },
+  "requirements": [
+    "Measure evaluated geometry",
+    "Preserve editable Blender sources",
+    "Use shared materials and texture atlases",
+    "Prefer inexpensive mobile shaders",
+    "Use emission masks for bioluminescence",
+    "Minimize transparency and overdraw",
+    "Use simple collision geometry",
+    "Profile Quest 2 before production approval",
+    "Verify exports with SHA-256",
+    "Keep generated credentials out of Git",
+    "Validate Unity import and SDK compatibility"
+  ],
+  "sdk_reference": {
+    "version": "4.0.46",
+    "unity": "6000.3.21f1",
+    "documentation": "https://altvr.app/docs/",
+    "performance_doc": "Docs/reference/performance.md",
+    "shader_doc": "Docs/shaders/overview.md",
+    "limitations": "Budgets are provisional, not SDK hard limits"
+  }
+}

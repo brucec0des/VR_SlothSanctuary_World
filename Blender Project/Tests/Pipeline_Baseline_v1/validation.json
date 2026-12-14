@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "blender_version": "5.3.1",
+  "geometry": {
+    "vertices": 24,
+    "polygons": 14,
+    "triangles": 44,
+    "materials": 1
+  },
+  "reimported_triangles": 44,
+  "files": {
+    "TEST_Bamboo.blend": {
+      "bytes": 97196,
+      "sha256": "79a8293b11b30556d6115c4e48cc01bac2bc1c28feeb78340da441179b387983"
+    },
+    "TEST_Bamboo.fbx": {
+      "bytes": 15788,
+      "sha256": "84d3c4bf84a88e9bbd2712300d09490f4fd1e5aee2f18e918d9d63a5b0eec9b5"
+    },
+    "TEST_Bamboo.png": {
+      "bytes": 83550,
+      "sha256": "997f676a2c41c6e33ea439538bdbb2d292c820434b2d212d76582cb8c77fc7b7"
+    }
+  }
+}

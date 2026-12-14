@@ -29,3 +29,18 @@ sysinfo.txt
 *.aab
 *.unitypackage
 .DS_Store
+
+
+# Sloth Sanctuary generated files and secrets
+*.blend[0-9]*
+/Unity Project/AssetBundles/
+/Unity Project/AssetCache/
+/Unity Project/BuildReport/
+/Unity Project/Assets/TemporaryStorage/
+/Unity Project/Assets/TemporaryStorage.meta
+/Unity Project/Assets/WebRoot/asset.world
+/Unity Project/Assets/WebRoot/asset.world.meta
+dontuploadmepassword*
+.env
+.env.*
+!.env.example

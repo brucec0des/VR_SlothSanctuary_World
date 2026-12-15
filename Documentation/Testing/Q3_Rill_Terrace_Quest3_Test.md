@@ -1,7 +1,9 @@
 # Rill terrace and Seedwing test world on Meta Quest 3
 
-Status: ready to upload privately and test in the headset. Nothing in this document is a headset measurement yet.
-Every result below is an editor build, an editor render or an editor physics check.
+Status: the first private headset visit has been made; no headset measurements are logged yet. The revision after
+that visit (spa collision, seats, swinging, night amber) is described in `Q3_Post_Headset_Revision.md`, with the
+next headset test and the 72 FPS procedure. Every result below is an editor build, an editor render or an editor
+physics check.
 
 The test world checks the pool, spa, infinity edge and waterfall of the rill terrace on Quest 3, together with
 the Seedwing lounge, bridge A and the bioluminescent forest around them. It is an inspection rig for one part of
@@ -114,7 +116,8 @@ You arrive on the terrace deck on the lodge side of the pool, facing the infinit
 - Walk every deck edge and both bridge sides. The terrace has invisible test walls (`TEST_Closures`) where it
   would normally join the rest of the loop. Report any place you can still fall off.
 - The pool has no swimming. If you step in you land on the pool floor about 1.5 m down and can teleport out.
-- The swing seats and hammocks are fixed props in this test. They do not swing and cannot be sat in yet.
+- The swings and hammocks have SDK seats, and the swings swing (see `Q3_Post_Headset_Revision.md` for what to
+  check).
 
 ## Results so far
 
@@ -130,10 +133,14 @@ You arrive on the terrace deck on the lodge side of the pool, facing the infinit
 | Run 2 (Day) build for the stills | Editor build | 22,973,528 bytes, build id `b20b761aa9b6`; kept outside Git |
 | Runs 1, 3, 4, 5, 7, 8 | Not rebuilt | The earlier terrace-only reference builds do not include the fixes or the Seedwing section. Build each from its menu item when you test it |
 | Day and Night stills | Editor render, not a headset capture | Clean rim line and a visible, lit pool floor at night; bridge, lounge and forest render with their night emission |
+| Spa inside collision | Editor physics check | Repaired: a bather stops at the visible spa wall in 36 of 36 directions |
+| Seats and swings | Editor physics check | 4 SDK seats; each is reached by the pointer first and each exit is clear deck. Swings stay within ±15° and come to rest 1 to 3° off level with the default sleep threshold |
+| Revised run 6 world package (Night, amber on) | Editor build through the SDK's own bundle build | Checklist: one expected warning. 23,084,616 bytes, build id `bdd87471b087` |
+| Bar, pool walls, foliage | Read-only source inspection | All three start in the Blender source or the export selection, not in Unity |
 | Quest 3 frame time, frame pacing, temperature | Headset | Not measured yet |
 
-Still open and not validated: multiplayer synchronisation, automatic day/night cycling, strict owner-only
-controls, functional swings and seats, and full-world visibility.
+Still open and not validated: multiplayer synchronisation, day/night switching, owner-only controls, how the
+seats and swings feel and sync in the headset, and full-world visibility.
 
 ## Credits
 

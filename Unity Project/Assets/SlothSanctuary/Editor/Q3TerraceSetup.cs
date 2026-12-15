@@ -23,7 +23,7 @@ namespace SlothSanctuary.EditorTools
         const string Root = Q3TerraceImport.Root;
         const string MatDir = Root + "Materials/";
         public const string ScenePath = "Assets/SlothSanctuary/Scenes/Q3_Terrace_Test.unity";
-        const string TerraceFbx = Root + "Water/Exchange/Q3_Terrace.fbx";
+        public const string TerraceFbx = Root + "Water/Exchange/Q3_Terrace.fbx";
         const string CollisionsFbx = Root + "Water/Exchange/Q3_Collisions.fbx";
         const string GlintsFbx = Root + "Water/Exchange/Q3_Optional_Glints.fbx";
         const int WaterLayer = 4;      // Unity built-in Water: walkable for movement, excluded from the probe capture
@@ -109,7 +109,7 @@ namespace SlothSanctuary.EditorTools
             if (mat.HasProperty("_ScrollSpeed")) mat.SetVector("_ScrollSpeed", new Vector4(s.Scroll.x, s.Scroll.y, 0, 0));
             if (mat.HasProperty("_EmissionColor"))
             {
-                mat.SetColor("_EmissionColor", day ? s.EmitDay : s.EmitNight);
+                mat.SetColor("_EmissionColor", day ? s.EmitDay : AmberNight && AmberSlots.Contains(slot) ? AmberEmission(s.EmitNight) : s.EmitNight);
                 if (s.EmissionMap != null) mat.SetTexture("_EmissionMap", Tex(s.EmissionMap));
                 mat.globalIlluminationFlags = MaterialGlobalIlluminationFlags.None; // no emissive light baked into a fixed lightmap
             }
@@ -190,6 +190,10 @@ namespace SlothSanctuary.EditorTools
             }
             Physics.SyncTransforms();
             report.AppendLine(CloseOpenEdges(root, cols));
+            report.Append(SpaInterior(terrace));
+            report.Append(BuildSwings(root, seed));
+            report.Append(BuildHammocks(root, seed, scols));
+            report.Append(BuildAmberRig(root));
 
             var spawn = new GameObject("Spawn_Deck");
             spawn.transform.SetParent(root.transform);
@@ -317,7 +321,8 @@ namespace SlothSanctuary.EditorTools
             var surface = MaterialFor("MAT_Q3_Surface", lighting);
             surface.SetFloat("_EnvironmentReflections", variant == "PBR_NoProbe" ? 0 : 1);
 
-            var sun = root.GetComponentInChildren<Light>(true);
+            var sun = root.transform.Find("Main_Light").GetComponent<Light>();
+            var amber = root.transform.Find("NIGHT_Amber_Prototype"); if (amber) amber.gameObject.SetActive(!day && AmberNight);
             sun.color = day ? new Color(1.0f, 0.95f, 0.86f) : new Color(0.55f, 0.68f, 1.0f);
             sun.intensity = day ? 1.15f : 0.12f;
             sun.transform.rotation = day ? Quaternion.Euler(52, -35, 0) : Quaternion.Euler(38, 140, 0);
@@ -357,7 +362,16 @@ namespace SlothSanctuary.EditorTools
 
 
         // ---------- Editor stills (Unity render of the scene, not a headset capture) ----------
-        public static void Capture(string lighting, string variant)
+        // -slothLighting Day|Night -slothVariant <name> [-slothTag <suffix>]: applies the variant, then renders the stills.
+        public static void CaptureCli()
+        {
+            var args = Environment.GetCommandLineArgs();
+            string Get(string n, string d) { int i = Array.IndexOf(args, n); return i >= 0 && i + 1 < args.Length ? args[i + 1] : d; }
+            try { ApplyVariant(Get("-slothLighting", "Day"), Get("-slothVariant", "PBR_Probe")); Capture(Get("-slothLighting", "Day"), Get("-slothVariant", "PBR_Probe"), Get("-slothTag", "")); EditorApplication.Exit(0); }
+            catch (Exception e) { Debug.LogException(e); EditorApplication.Exit(1); }
+        }
+
+        public static void Capture(string lighting, string variant, string tag = "")
         {
             var scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
             var root = scene.GetRootGameObjects().First(g => g.name == "Q3_Terrace_Test");
@@ -374,6 +388,8 @@ namespace SlothSanctuary.EditorTools
                 ("E_Bridge", BridgeEnd + new Vector3(-0.6f, 1.6f, -1.2f), BridgeStart + Vector3.up * 1.2f),
                 ("F_Lounge", BridgeStart + new Vector3(0.2f, 1.6f, -0.6f), C("INT_Seedwing_Swing_A") + Vector3.down * 0.6f),
                 ("G_Forest", BridgeStart + new Vector3(-1.5f, 1.6f, 1.0f), BridgeStart + new Vector3(8f, 4f, 12f)),
+                ("H_Bar", Q3RevisionProbe.BarBox.center + new Vector3(-3.2f, 0.4f, 0.3f), Q3RevisionProbe.BarBox.center + Vector3.down * 0.2f),
+                ("I_Seats", new Vector3(16.3f, 4.75f, 9.6f), new Vector3(15.0f, 3.6f, 13.2f)),
             };
             string dir = Path.Combine(EvidenceDir, "Screens"); Directory.CreateDirectory(dir);
             ShaderUtil.allowAsyncCompilation = false; // no placeholder shaders in the stills
@@ -391,7 +407,7 @@ namespace SlothSanctuary.EditorTools
                 RenderTexture.active = rt;
                 var tex = new Texture2D(rt.width, rt.height, TextureFormat.RGB24, false);
                 tex.ReadPixels(new Rect(0, 0, rt.width, rt.height), 0, 0); tex.Apply();
-                File.WriteAllBytes(Path.Combine(dir, $"{lighting}_{variant}_{v.name}.png"), tex.EncodeToPNG());
+                File.WriteAllBytes(Path.Combine(dir, $"{lighting}_{variant}{tag}_{v.name}.png"), tex.EncodeToPNG());
                 UnityEngine.Object.DestroyImmediate(tex);
             }
             RenderTexture.active = null; cam.targetTexture = null;

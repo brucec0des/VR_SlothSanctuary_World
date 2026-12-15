@@ -1,0 +1,422 @@
+{
+  "Bromeliad_0": [
+    {
+      "mesh": "VEG_Bromeliad_0_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Bromeliad_0_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Bromeliad_0_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Bromeliad_1": [
+    {
+      "mesh": "VEG_Bromeliad_1_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Bromeliad_1_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Bromeliad_1_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Bromeliad_2": [
+    {
+      "mesh": "VEG_Bromeliad_2_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Bromeliad_2_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Bromeliad_2_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Bromeliad_3": [
+    {
+      "mesh": "VEG_Bromeliad_3_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Bromeliad_3_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Bromeliad_3_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Bromeliad_4": [
+    {
+      "mesh": "VEG_Bromeliad_4_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Bromeliad_4_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Bromeliad_4_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Bromeliad_5": [
+    {
+      "mesh": "VEG_Bromeliad_5_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Bromeliad_5_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Bromeliad_5_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Calathea_0": [
+    {
+      "mesh": "VEG_Calathea_0_LOD0",
+      "triangles": 48
+    },
+    {
+      "mesh": "VEG_Calathea_0_LOD1",
+      "triangles": 16
+    },
+    {
+      "mesh": "VEG_Calathea_0_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Calathea_1": [
+    {
+      "mesh": "VEG_Calathea_1_LOD0",
+      "triangles": 48
+    },
+    {
+      "mesh": "VEG_Calathea_1_LOD1",
+      "triangles": 16
+    },
+    {
+      "mesh": "VEG_Calathea_1_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Calathea_2": [
+    {
+      "mesh": "VEG_Calathea_2_LOD0",
+      "triangles": 48
+    },
+    {
+      "mesh": "VEG_Calathea_2_LOD1",
+      "triangles": 16
+    },
+    {
+      "mesh": "VEG_Calathea_2_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Calathea_4": [
+    {
+      "mesh": "VEG_Calathea_4_LOD0",
+      "triangles": 48
+    },
+    {
+      "mesh": "VEG_Calathea_4_LOD1",
+      "triangles": 16
+    },
+    {
+      "mesh": "VEG_Calathea_4_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Crown_0": [
+    {
+      "mesh": "VEG_Crown_0_LOD0",
+      "triangles": 60
+    },
+    {
+      "mesh": "VEG_Crown_0_LOD1",
+      "triangles": 30
+    },
+    {
+      "mesh": "VEG_Crown_0_LOD2",
+      "triangles": 16
+    }
+  ],
+  "Crown_1": [
+    {
+      "mesh": "VEG_Crown_1_LOD0",
+      "triangles": 60
+    },
+    {
+      "mesh": "VEG_Crown_1_LOD1",
+      "triangles": 30
+    },
+    {
+      "mesh": "VEG_Crown_1_LOD2",
+      "triangles": 16
+    }
+  ],
+  "Crown_2": [
+    {
+      "mesh": "VEG_Crown_2_LOD0",
+      "triangles": 60
+    },
+    {
+      "mesh": "VEG_Crown_2_LOD1",
+      "triangles": 30
+    },
+    {
+      "mesh": "VEG_Crown_2_LOD2",
+      "triangles": 16
+    }
+  ],
+  "Crown_3": [
+    {
+      "mesh": "VEG_Crown_3_LOD0",
+      "triangles": 60
+    },
+    {
+      "mesh": "VEG_Crown_3_LOD1",
+      "triangles": 30
+    },
+    {
+      "mesh": "VEG_Crown_3_LOD2",
+      "triangles": 16
+    }
+  ],
+  "Dew_0": [
+    {
+      "mesh": "VEG_Dew_0_LOD0",
+      "triangles": 70
+    },
+    {
+      "mesh": "VEG_Dew_0_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Dew_0_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Dew_1": [
+    {
+      "mesh": "VEG_Dew_1_LOD0",
+      "triangles": 70
+    },
+    {
+      "mesh": "VEG_Dew_1_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Dew_1_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Dew_2": [
+    {
+      "mesh": "VEG_Dew_2_LOD0",
+      "triangles": 70
+    },
+    {
+      "mesh": "VEG_Dew_2_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Dew_2_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Rainchain_0": [
+    {
+      "mesh": "VEG_Rainchain_0_LOD0",
+      "triangles": 46
+    },
+    {
+      "mesh": "VEG_Rainchain_0_LOD1",
+      "triangles": 20
+    },
+    {
+      "mesh": "VEG_Rainchain_0_LOD2",
+      "triangles": 8
+    }
+  ],
+  "Rainchain_1": [
+    {
+      "mesh": "VEG_Rainchain_1_LOD0",
+      "triangles": 62
+    },
+    {
+      "mesh": "VEG_Rainchain_1_LOD1",
+      "triangles": 20
+    },
+    {
+      "mesh": "VEG_Rainchain_1_LOD2",
+      "triangles": 8
+    }
+  ],
+  "Rainchain_2": [
+    {
+      "mesh": "VEG_Rainchain_2_LOD0",
+      "triangles": 30
+    },
+    {
+      "mesh": "VEG_Rainchain_2_LOD1",
+      "triangles": 12
+    },
+    {
+      "mesh": "VEG_Rainchain_2_LOD2",
+      "triangles": 6
+    }
+  ],
+  "Rainchain_3": [
+    {
+      "mesh": "VEG_Rainchain_3_LOD0",
+      "triangles": 62
+    },
+    {
+      "mesh": "VEG_Rainchain_3_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Rainchain_3_LOD2",
+      "triangles": 10
+    }
+  ],
+  "Rainchain_4": [
+    {
+      "mesh": "VEG_Rainchain_4_LOD0",
+      "triangles": 62
+    },
+    {
+      "mesh": "VEG_Rainchain_4_LOD1",
+      "triangles": 20
+    },
+    {
+      "mesh": "VEG_Rainchain_4_LOD2",
+      "triangles": 8
+    }
+  ],
+  "Star_0": [
+    {
+      "mesh": "VEG_Star_0_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Star_0_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Star_0_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Star_1": [
+    {
+      "mesh": "VEG_Star_1_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Star_1_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Star_1_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Star_2": [
+    {
+      "mesh": "VEG_Star_2_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Star_2_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Star_2_LOD2",
+      "triangles": 11
+    }
+  ],
+  "Star_3": [
+    {
+      "mesh": "VEG_Star_3_LOD0",
+      "triangles": 39
+    },
+    {
+      "mesh": "VEG_Star_3_LOD1",
+      "triangles": 24
+    },
+    {
+      "mesh": "VEG_Star_3_LOD2",
+      "triangles": 11
+    }
+  ],
+  "TreeFern_0": [
+    {
+      "mesh": "VEG_TreeFern_0_LOD0",
+      "triangles": 168
+    },
+    {
+      "mesh": "VEG_TreeFern_0_LOD1",
+      "triangles": 12
+    },
+    {
+      "mesh": "VEG_TreeFern_0_LOD2",
+      "triangles": 10
+    }
+  ],
+  "TreeFern_1": [
+    {
+      "mesh": "VEG_TreeFern_1_LOD0",
+      "triangles": 168
+    },
+    {
+      "mesh": "VEG_TreeFern_1_LOD1",
+      "triangles": 12
+    },
+    {
+      "mesh": "VEG_TreeFern_1_LOD2",
+      "triangles": 10
+    }
+  ],
+  "TreeFern_2": [
+    {
+      "mesh": "VEG_TreeFern_2_LOD0",
+      "triangles": 168
+    },
+    {
+      "mesh": "VEG_TreeFern_2_LOD1",
+      "triangles": 12
+    },
+    {
+      "mesh": "VEG_TreeFern_2_LOD2",
+      "triangles": 10
+    }
+  ],
+  "TreeFern_3": [
+    {
+      "mesh": "VEG_TreeFern_3_LOD0",
+      "triangles": 168
+    },
+    {
+      "mesh": "VEG_TreeFern_3_LOD1",
+      "triangles": 12
+    },
+    {
+      "mesh": "VEG_TreeFern_3_LOD2",
+      "triangles": 10
+    }
+  ]
+}

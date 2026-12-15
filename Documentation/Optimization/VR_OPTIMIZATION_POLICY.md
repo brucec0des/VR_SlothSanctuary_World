@@ -1,14 +1,14 @@
 # VR OPTIMIZATION POLICY
 
-Version: 1.0.0
+Version: 1.1.0
 Project: Sloth Sanctuary
-Status: Initial provisional production standards
+Status: Quest 3 production targets, subject to profiling
 
 ## Primary objective
 
 Deliver a visually rich rainforest environment while
-prioritizing standalone Quest 2 performance and comfort.
-Quest 3 is also supported.
+prioritizing standalone Quest 3 performance and comfort.
+Quest 2 compatibility is optional and must preserve Quest 3 quality.
 
 ## Initial budgets
 
@@ -64,8 +64,13 @@ Every production asset requires geometry inspection,
 material inspection, scale verification, export
 validation and SHA-256 checksums.
 
-Unity import, SDK Builder checks and actual Quest 2
-and Quest 3 testing are required before final approval.
+Unity import, SDK Builder checks and actual Quest 3
+testing at 72 FPS or better are required before final approval.
+
+The initial 75,000 cluster and 300,000 world triangle allocations are provisional.
+Reassess geometry, texture memory, materials, lightmaps, draws and shader cost with
+measured CPU and GPU frame times. Document visual gains and cost before raising budgets.
+See the [water and environment requirements](../Architecture/Forest_Rooms_Quest_3.md).
 
 ## Known unresolved items
 

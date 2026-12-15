@@ -1,0 +1,73 @@
+{
+ "MAT_Mobile_Lodge": {
+  "maps": [
+   "TEX_Surface.png",
+   "TEX_Normal.png",
+   "TEX_Light.png"
+  ],
+  "emission_strength_reference": [
+   1.26,
+   8.0
+  ],
+  "roughness": 0.45
+ },
+ "MAT_Mobile_Bridge": {
+  "maps": [
+   "TEX_Surface.png",
+   "TEX_Light.png"
+  ],
+  "emission_strength_reference": [
+   1.45,
+   6.0
+  ],
+  "roughness": 0.5
+ },
+ "MAT_Mobile_Seat": {
+  "maps": [
+   "TEX_Surface.png",
+   "TEX_Normal.png",
+   "TEX_Light.png"
+  ],
+  "emission_strength_reference": [
+   0.16,
+   3.0
+  ],
+  "roughness": 0.48
+ },
+ "MAT_Mobile_Water": {
+  "maps": [
+   "TEX_Surface.png",
+   "TEX_Normal.png",
+   "TEX_Light.png"
+  ],
+  "emission_strength_reference": [
+   0.15,
+   2.6
+  ],
+  "roughness": 0.14
+ },
+ "MAT_Mobile_Cliff": {
+  "maps": [
+   "TEX_Surface.png",
+   "TEX_Normal.png",
+   "TEX_Light.png"
+  ],
+  "emission_strength_reference": [
+   0.085,
+   3.3
+  ],
+  "roughness": 0.76
+ },
+ "MAT_Mobile_Forest": {
+  "maps": [
+   "TEX_Surface.png",
+   "TEX_Normal.png",
+   "TEX_Light.png"
+  ],
+  "emission_strength_reference": [
+   0.085,
+   3.3
+  ],
+  "roughness": 0.55
+ }
+}

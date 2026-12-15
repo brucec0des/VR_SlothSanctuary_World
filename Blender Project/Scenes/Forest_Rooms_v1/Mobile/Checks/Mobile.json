@@ -1,0 +1,186 @@
+{
+ "totals": {
+  "06": {
+   "objects": 44,
+   "mesh_sources": 14,
+   "unique": 15250,
+   "placed": 18333,
+   "slots": 44,
+   "materials": 2,
+   "degenerate": {}
+  },
+  "07": {
+   "objects": 12,
+   "mesh_sources": 4,
+   "unique": 15000,
+   "placed": 22018,
+   "slots": 12,
+   "materials": 2,
+   "degenerate": {}
+  },
+  "11": {
+   "objects": 253,
+   "mesh_sources": 25,
+   "unique": 11456,
+   "placed": 57732,
+   "slots": 253,
+   "materials": 4,
+   "degenerate": {}
+  },
+  "A": {
+   "objects": 1,
+   "mesh_sources": 1,
+   "unique": 1892,
+   "placed": 1892,
+   "slots": 1,
+   "materials": 1,
+   "degenerate": {}
+  },
+  "B": {
+   "objects": 1,
+   "mesh_sources": 1,
+   "unique": 1480,
+   "placed": 1480,
+   "slots": 1,
+   "materials": 1,
+   "degenerate": {}
+  },
+  "C": {
+   "objects": 1,
+   "mesh_sources": 1,
+   "unique": 2500,
+   "placed": 2500,
+   "slots": 1,
+   "materials": 1,
+   "degenerate": {}
+  },
+  "Far": {
+   "objects": 613,
+   "mesh_sources": 19,
+   "unique": 2787,
+   "placed": 12559,
+   "slots": 613,
+   "materials": 1,
+   "degenerate": {}
+  },
+  "Land": {
+   "objects": 2,
+   "mesh_sources": 2,
+   "unique": 6698,
+   "placed": 6698,
+   "slots": 2,
+   "materials": 2,
+   "degenerate": {}
+  },
+  "Near": {
+   "objects": 1410,
+   "mesh_sources": 94,
+   "unique": 14985,
+   "placed": 55844,
+   "slots": 1410,
+   "materials": 1,
+   "degenerate": {}
+  },
+  "visible": {
+   "objects": 2337,
+   "mesh_sources": 149,
+   "unique": 71849,
+   "placed": 179056,
+   "slots": 2337,
+   "materials": 7,
+   "degenerate": {}
+  },
+  "guides": {
+   "objects": 26,
+   "mesh_sources": 26,
+   "unique": 2434,
+   "placed": 2434,
+   "slots": 26,
+   "materials": 1,
+   "degenerate": {}
+  },
+  "extras": {
+   "unplaced_LOD_meshes": 17,
+   "extra_triangles": 596
+  }
+ },
+ "chairs": {
+  "A": {
+   "min_floor_m": 0.2266928672790529,
+   "intersections": {},
+   "max_anchor_error_m": 9.5367431640625e-07,
+   "max_angle_error_rad": 3.017777189251447e-08,
+   "poses": 31
+  },
+  "B": {
+   "min_floor_m": 0.2266928672790529,
+   "intersections": {},
+   "max_anchor_error_m": 9.5367431640625e-07,
+   "max_angle_error_rad": 3.017777189251447e-08,
+   "poses": 31
+  }
+ },
+ "matched_cameras": 19,
+ "lights": [
+  "Trade winds"
+ ],
+ "textures": {
+  "TEX_Light.png": {
+   "size": [
+    512,
+    512
+   ],
+   "color": "sRGB",
+   "rgba8_with_mips": 1398100,
+   "astc6_with_mips": 158432,
+   "bytes": 77493
+  },
+  "TEX_Luciferin.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "color": "sRGB",
+   "rgba8_with_mips": 5592404,
+   "astc6_with_mips": 626288,
+   "bytes": 2081902
+  },
+  "TEX_Normal.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "color": "Non-Color",
+   "rgba8_with_mips": 5592404,
+   "astc6_with_mips": 626288,
+   "bytes": 2476422
+  },
+  "TEX_Petal.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "color": "sRGB",
+   "rgba8_with_mips": 5592404,
+   "astc6_with_mips": 626288,
+   "bytes": 962232
+  },
+  "TEX_Surface.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "color": "sRGB",
+   "rgba8_with_mips": 5592404,
+   "astc6_with_mips": 626288,
+   "bytes": 4443416
+  }
+ },
+ "instance_placement_counts": {
+  "-1": 342,
+  "1": 905,
+  "0": 405,
+  "2": 685
+ },
+ "sha256": "7fc425e406a3798b3f6f2e96fff9c96c7e93c7e568b5923abf3deecc30905f3e"
+}

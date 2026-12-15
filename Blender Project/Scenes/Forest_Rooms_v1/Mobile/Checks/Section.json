@@ -1,0 +1,137 @@
+{
+ "checks": {
+  "07.0": {
+   "cells": 35,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 47547,
+   "unsupported": 0,
+   "first_miss": null
+  },
+  "07.1": {
+   "cells": 3,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 2729,
+   "unsupported": 0,
+   "first_miss": null
+  },
+  "07.2": {
+   "cells": 1,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 198,
+   "unsupported": 0,
+   "first_miss": null
+  },
+  "07.3": {
+   "cells": 1,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 198,
+   "unsupported": 0,
+   "first_miss": null
+  },
+  "A": {
+   "cells": 50,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 9588,
+   "unsupported": 0,
+   "first_miss": null
+  },
+  "landing": {
+   "cells": 3,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 3450,
+   "unsupported": 0,
+   "first_miss": null
+  },
+  "INT_Seedwing_Board_A": {
+   "cells": 1,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 378,
+   "unsupported": 0,
+   "first_miss": null,
+   "min_xyz": [
+    -3.825000047683716,
+    0.27000001072883606,
+    0.0
+   ],
+   "max_xyz": [
+    -2.375,
+    1.5299999713897705,
+    2.0999999046325684
+   ]
+  },
+  "INT_Seedwing_Board_B": {
+   "cells": 1,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 378,
+   "unsupported": 0,
+   "first_miss": null,
+   "min_xyz": [
+    -0.02500000037252903,
+    0.27000001072883606,
+    0.0
+   ],
+   "max_xyz": [
+    1.4249999523162842,
+    1.5299999713897705,
+    2.0999999046325684
+   ]
+  },
+  "INT_Seedwing_Dismount_A": {
+   "cells": 1,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 357,
+   "unsupported": 0,
+   "first_miss": null,
+   "min_xyz": [
+    -3.8399999141693115,
+    1.190000057220459,
+    0.0
+   ],
+   "max_xyz": [
+    -2.359999895095825,
+    2.390000104904175,
+    2.0999999046325684
+   ]
+  },
+  "INT_Seedwing_Dismount_B": {
+   "cells": 1,
+   "contained_vertices": {},
+   "boundary_contacts": [],
+   "clear": true,
+   "floor_probes": 357,
+   "unsupported": 0,
+   "first_miss": null,
+   "min_xyz": [
+    -0.03999999910593033,
+    1.190000057220459,
+    0.0
+   ],
+   "max_xyz": [
+    1.440000057220459,
+    2.390000104904175,
+    2.0999999046325684
+   ]
+  }
+ },
+ "mesh_count": 86,
+ "probes": 65180,
+ "passed": true
+}

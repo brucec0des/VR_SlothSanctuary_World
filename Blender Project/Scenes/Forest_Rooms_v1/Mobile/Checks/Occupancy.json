@@ -1,0 +1,333 @@
+{
+  "scope": "Assembled Blender scene, world metres. Raw static meshes with both seats at rest. See Swing.json for motion.",
+  "method": [
+    "Vertex containment inside triangulated vertical prisms, plus BVH boundary intersections. Visible meshes include all forest layers. Excludes hidden proxies and FX_Fireflies.",
+    "Paths use 12 mm above floor through 2.50 m. Board and exit boxes use 1 mm above floor through their actual top.",
+    "Original envelopes follow route normals. Full width uses perpendicular strips plus circumscribed 48-sided turns on 06 and 07. Other offsets are widened to ensure the requested perpendicular component at every segment end.",
+    "Each join checks both adjoining spans, centreline alignment and nominal 2.4 m edge alignment.",
+    "Support on six walking proxies by grid rays within 25 mm of expected surface. Grid parameter intervals at most 75 mm."
+  ],
+  "limits": "Static visual geometry and sampled support only. No physics, avatar clearance, dynamic motion or runtime certification.",
+  "visible_meshes_tested": 2336,
+  "floor_proxies": 6,
+  "routes": {
+    "06": {
+      "width_m": 2.4,
+      "original_envelope": {
+        "cells": 10,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 19,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 30768,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "11": {
+      "width_m": 2.4,
+      "original_envelope": {
+        "cells": 79,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 79,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 19312,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "07.0": {
+      "width_m": 2.4,
+      "original_envelope": {
+        "cells": 19,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 37,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 50719,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "07.1": {
+      "width_m": 1.2,
+      "original_envelope": {
+        "cells": 2,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 3,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 2726,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "07.2": {
+      "width_m": 1.2,
+      "original_envelope": {
+        "cells": 1,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 1,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 198,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "07.3": {
+      "width_m": 1.2,
+      "original_envelope": {
+        "cells": 1,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 1,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 198,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "A": {
+      "width_m": 2.4,
+      "original_envelope": {
+        "cells": 50,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 50,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 9588,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "B": {
+      "width_m": 2.4,
+      "original_envelope": {
+        "cells": 39,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 39,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 7956,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    },
+    "C": {
+      "width_m": 2.4,
+      "original_envelope": {
+        "cells": 69,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true
+      },
+      "full_width": {
+        "cells": 69,
+        "contained_vertices": {},
+        "boundary_contacts": [],
+        "clear": true,
+        "floor_probes": 11730,
+        "unsupported": 0,
+        "first_miss": null
+      },
+      "clear": true
+    }
+  },
+  "joins": {
+    "06 / A": {
+      "cells": 2,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 850,
+      "unsupported": 0,
+      "first_miss": null,
+      "centre_gap_m": 0.0,
+      "edge_gap_m": 0.0
+    },
+    "A / 07.0": {
+      "cells": 2,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 1156,
+      "unsupported": 0,
+      "first_miss": null,
+      "centre_gap_m": 0.0,
+      "edge_gap_m": 0.0
+    },
+    "07.0 / C": {
+      "cells": 2,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 782,
+      "unsupported": 0,
+      "first_miss": null,
+      "centre_gap_m": 0.0,
+      "edge_gap_m": 0.0
+    },
+    "C / 11": {
+      "cells": 2,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 408,
+      "unsupported": 0,
+      "first_miss": null,
+      "centre_gap_m": 0.0,
+      "edge_gap_m": 0.0
+    },
+    "11 / B": {
+      "cells": 2,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 442,
+      "unsupported": 0,
+      "first_miss": null,
+      "centre_gap_m": 0.0,
+      "edge_gap_m": 0.0
+    },
+    "B / 06": {
+      "cells": 2,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 816,
+      "unsupported": 0,
+      "first_miss": null,
+      "centre_gap_m": 0.0,
+      "edge_gap_m": 0.0
+    }
+  },
+  "reservations": {
+    "INT_Seedwing_Board_A": {
+      "cells": 1,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 378,
+      "unsupported": 0,
+      "first_miss": null,
+      "min_xyz": [
+        -20.825000762939453,
+        -10.729999542236328,
+        3.049999952316284
+      ],
+      "max_xyz": [
+        -19.375,
+        -9.470000267028809,
+        5.150000095367432
+      ]
+    },
+    "INT_Seedwing_Board_B": {
+      "cells": 1,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 378,
+      "unsupported": 0,
+      "first_miss": null,
+      "min_xyz": [
+        -17.024999618530273,
+        -10.729999542236328,
+        3.049999952316284
+      ],
+      "max_xyz": [
+        -15.574999809265137,
+        -9.470000267028809,
+        5.150000095367432
+      ]
+    },
+    "INT_Seedwing_Dismount_A": {
+      "cells": 1,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 378,
+      "unsupported": 0,
+      "first_miss": null,
+      "min_xyz": [
+        -20.84000015258789,
+        -9.8100004196167,
+        3.049999952316284
+      ],
+      "max_xyz": [
+        -19.360000610351562,
+        -8.609999656677246,
+        5.150000095367432
+      ]
+    },
+    "INT_Seedwing_Dismount_B": {
+      "cells": 1,
+      "contained_vertices": {},
+      "boundary_contacts": [],
+      "clear": true,
+      "floor_probes": 378,
+      "unsupported": 0,
+      "first_miss": null,
+      "min_xyz": [
+        -17.040000915527344,
+        -9.8100004196167,
+        3.049999952316284
+      ],
+      "max_xyz": [
+        -15.5600004196167,
+        -8.609999656677246,
+        5.150000095367432
+      ]
+    }
+  },
+  "pass": true
+}

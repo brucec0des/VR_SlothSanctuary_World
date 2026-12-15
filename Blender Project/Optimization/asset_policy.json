@@ -1,10 +1,9 @@
 {
   "project": "Sloth Sanctuary",
-  "version": "1.0.0",
-  "status": "initial_provisional_budgets",
-  "minimum_headset": "Meta Quest 2",
+  "version": "1.1.0",
+  "status": "quest_3_provisional_budgets",
+  "minimum_headset": "Meta Quest 3",
   "supported_headsets": [
-    "Meta Quest 2",
     "Meta Quest 3"
   ],
   "target_fps": 72,
@@ -46,10 +45,12 @@
     "Use emission masks for bioluminescence",
     "Minimize transparency and overdraw",
     "Use simple collision geometry",
-    "Profile Quest 2 before production approval",
+    "Measure at least 72 FPS on Quest 3 before production approval",
     "Verify exports with SHA-256",
     "Keep generated credentials out of Git",
-    "Validate Unity import and SDK compatibility"
+    "Validate Unity import and SDK compatibility",
+    "Justify revised budgets with Quest 3 captures",
+    "Evaluate pool, spa and underwater lighting on device in day and night states"
   ],
   "sdk_reference": {
     "version": "4.0.46",
@@ -58,5 +59,10 @@
     "performance_doc": "Docs/reference/performance.md",
     "shader_doc": "Docs/shaders/overview.md",
     "limitations": "Budgets are provisional, not SDK hard limits"
-  }
+  },
+  "primary_headset": "Meta Quest 3",
+  "optional_headsets": [
+    "Meta Quest 2"
+  ],
+  "water_lighting": "Recessed pool and spa lights with baked gradients, emissive fixtures and synchronized night response"
 }

@@ -1,0 +1,82 @@
+{
+  "garden_charts": 8117,
+  "cell_px": 11,
+  "palette": {
+    "Amber": 0,
+    "Blue": 1,
+    "Brass": 2,
+    "Cold": 3,
+    "Cyan": 4,
+    "Garden": 5,
+    "Ivory": 6,
+    "Lagoon": 7,
+    "Linen": 8,
+    "Mint": 9,
+    "Mist": 10,
+    "Orchid": 11,
+    "Petal": 12,
+    "Rust": 13,
+    "Seed": 14,
+    "Spray": 15,
+    "Star": 16,
+    "Turquoise": 17,
+    "Violet": 18
+  },
+  "tiles": {
+    "Teak": [
+      0,
+      0,
+      512,
+      "Heartwood"
+    ],
+    "Bark": [
+      512,
+      0,
+      512,
+      "Ceiba"
+    ],
+    "Leaf": [
+      0,
+      512,
+      256,
+      "Understory"
+    ],
+    "Bamboo": [
+      256,
+      512,
+      256,
+      "Bamboo_Golden"
+    ],
+    "Fiber": [
+      512,
+      512,
+      256,
+      "Basket"
+    ],
+    "Stone": [
+      768,
+      512,
+      256,
+      "Lava"
+    ],
+    "Water": [
+      0,
+      768,
+      256,
+      null
+    ],
+    "Darkwood": [
+      256,
+      768,
+      256,
+      "Heartwood"
+    ],
+    "Moss": [
+      512,
+      768,
+      256,
+      "Ceiba"
+    ]
+  },
+  "local_AO_rays": 9
+}

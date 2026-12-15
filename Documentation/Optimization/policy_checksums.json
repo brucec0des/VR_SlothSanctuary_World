@@ -1,10 +1,10 @@
 {
   "Blender Project/Optimization/asset_policy.json": {
-    "bytes": 1723,
-    "sha256": "32209e6f1b7e2c7bd004092a0b6125f473d651fded87d9de3cbcce1be9d01f11"
+    "bytes": 2069,
+    "sha256": "1d5482d26922ed5f236f1f74abbb39615960e2244c876ae2d770d2e1f35c2b14"
   },
   "Documentation/Optimization/VR_OPTIMIZATION_POLICY.md": {
-    "bytes": 2380,
-    "sha256": "ec1026274707aaf7a385bf93d91a32d990508fddbc946047babff0711624c99b"
+    "bytes": 2782,
+    "sha256": "5d7080ee127e0438a079cedda2d17bdac8c21b7c747ce9bfbd73cf3b68f980c2"
   }
 }

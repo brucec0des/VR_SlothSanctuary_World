@@ -1,0 +1,217 @@
+{
+ "per_mesh_max_uv_linear_rgb": {
+  "ARC_06_Bezels": [
+   0.0,
+   0.0
+  ],
+  "ARC_06_Lodge": [
+   0.0,
+   0.0
+  ],
+  "ARC_06_geothermal_spa": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_Infinity_flow": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_Ribbons": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_Rill_Lining": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_Spa_Lining": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_carved_pool_bowl": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_negative_edge": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_rainwater_skin": [
+   0.0,
+   0.0
+  ],
+  "ENV_06_spa_water": [
+   0.0,
+   0.0
+  ],
+  "ENV_Land_Cliff": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_brazier": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_brazier.001": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_brazier.002": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_brazier.003": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_brazier.004": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_brazier.005": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Ivory": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Ivory.002": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Ivory.003": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Ivory.004": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Moss": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Moss.002": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Moss.003": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Moss.005": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Moss.006": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Moss.008": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Rust.001": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Rust.002": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Rust.003": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Rust.008": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Rust.009": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Rust.010": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Rust.011": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Turquoise.001": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Turquoise.003": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Turquoise.005": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Turquoise.007": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_carafe_Turquoise.009": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_rattan_orb": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_rattan_orb.001": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_rattan_orb.002": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_rattan_orb.003": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_shell_stool": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_shell_stool.001": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_shell_stool.002": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_shell_stool.003": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_sunlounger": [
+   0.0,
+   0.0
+  ],
+  "FUR_06_sunlounger.001": [
+   0.0,
+   0.0
+  ],
+  "FX_06_Recessed_lenses": [
+   0.0,
+   0.0
+  ],
+  "FX_06_Glimmer_Rill": [
+   0.0,
+   0.0
+  ],
+  "FX_06_Glimmer_Spa": [
+   0.0,
+   0.0
+  ]
+ },
+ "outside_tolerance": {}
+}

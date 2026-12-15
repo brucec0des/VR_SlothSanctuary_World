@@ -1,0 +1,360 @@
+{
+ "ARC_06_Lodge": {
+  "triangles": 10815,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Mobile_Lodge"
+  ]
+ },
+ "ENV_06_carved_pool_bowl": {
+  "triangles": 770,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Mobile_Lodge"
+  ]
+ },
+ "ENV_06_negative_edge": {
+  "triangles": 268,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Mobile_Lodge"
+  ]
+ },
+ "ENV_Land_Cliff": {
+  "triangles": 987,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Mobile_Cliff"
+  ]
+ },
+ "ARC_06_geothermal_spa": {
+  "triangles": 2408,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Mobile_Lodge"
+  ]
+ },
+ "ENV_06_rainwater_skin": {
+  "triangles": 78,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Surface"
+  ]
+ },
+ "ENV_06_spa_water": {
+  "triangles": 42,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Surface"
+  ]
+ },
+ "ENV_06_Rill_Lining": {
+  "triangles": 2956,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Interior"
+  ]
+ },
+ "ENV_06_Spa_Lining": {
+  "triangles": 976,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Interior"
+  ]
+ },
+ "FX_06_Recessed_lenses": {
+  "triangles": 90,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Ports"
+  ]
+ },
+ "ARC_06_Bezels": {
+  "triangles": 480,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Mobile_Lodge"
+  ]
+ },
+ "ENV_06_Infinity_flow": {
+  "triangles": 64,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Runoff"
+  ]
+ },
+ "ENV_06_Ribbons": {
+  "triangles": 2356,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Falls"
+  ]
+ },
+ "FX_06_Glimmer_Rill": {
+  "triangles": 78,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Glimmer"
+  ]
+ },
+ "FX_06_Glimmer_Spa": {
+  "triangles": 42,
+  "degenerate": 0,
+  "uv": 1,
+  "col": 1,
+  "slot": [
+   "MAT_Q3_Glimmer"
+  ]
+ },
+ "overlaps": {
+  "ENV_06_Rill_Lining vs ENV_06_negative_edge": 0,
+  "FX_06_Recessed_lenses vs ENV_06_carved_pool_bowl": 0,
+  "FX_06_Recessed_lenses vs ARC_06_geothermal_spa": 0,
+  "FX_06_Recessed_lenses vs ENV_06_Rill_Lining": 0,
+  "FX_06_Recessed_lenses vs ENV_06_Spa_Lining": 0,
+  "ENV_06_rainwater_skin vs ENV_06_negative_edge": 0,
+  "ENV_06_spa_water vs ARC_06_geothermal_spa": 0
+ },
+ "ports": [
+  {
+   "wall": 4,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 11,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 18,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 25,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 30,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 44,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 50,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 56,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 61,
+   "room": "Rill",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.324,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 2,
+   "room": "Spa",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.215,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 9,
+   "room": "Spa",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.215,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 16,
+   "room": "Spa",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.215,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 23,
+   "room": "Spa",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.215,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 30,
+   "room": "Spa",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.215,
+   "inset_m": 0.014,
+   "clear": true
+  },
+  {
+   "wall": 37,
+   "room": "Spa",
+   "first": "FX_06_Recessed_lenses",
+   "depth_m": 0.215,
+   "inset_m": 0.014,
+   "clear": true
+  }
+ ],
+ "maps": {
+  "TEX_Light.png": true,
+  "TEX_Luciferin.png": true,
+  "TEX_Normal.png": true,
+  "TEX_Petal.png": true,
+  "TEX_Q3_Flow.png": true,
+  "TEX_Q3_Glints.png": true,
+  "TEX_Q3_RippleN.png": true,
+  "TEX_Q3_Skin.png": true,
+  "TEX_Q3_Soft.png": true,
+  "TEX_Surface.png": true
+ },
+ "motion": {
+  "Interior": [
+   [
+    0.0,
+    -0.0
+   ],
+   [
+    0.018,
+    -0.012
+   ],
+   [
+    0.054,
+    -0.036
+   ]
+  ],
+  "Glimmer": [
+   [
+    -0.0,
+    0.0
+   ],
+   [
+    -0.021,
+    0.017
+   ],
+   [
+    -0.063,
+    0.051
+   ]
+  ],
+  "Runoff": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.004,
+    0.34
+   ],
+   [
+    0.012,
+    1.02
+   ]
+  ],
+  "Falls": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.002,
+    0.49
+   ],
+   [
+    0.006,
+    1.47
+   ]
+  ]
+ },
+ "source_sha256": "3f59b3712905c6450fb793c84667080298ace944f1ca94059dc62617b907970d",
+ "unchanged_colliders": {
+  "COL_06_walk": true,
+  "COL_06_perimeter": true,
+  "COL_06_pool_volume": true,
+  "COL_06_overflow_barrier": true,
+  "COL_06_bath_tread": true,
+  "COL_06_bath_tread.001": true,
+  "COL_06_bath_tread.002": true,
+  "COL_06_spa_volume": true,
+  "COL_06_spa_breast": true,
+  "COL_06_bar": true,
+  "COL_06_loungers": true,
+  "COL_Seedwing_Walk": true,
+  "COL_11 | continuous garden walking ribbon": true,
+  "COL_A_Walk": true,
+  "COL_A_Edge": true,
+  "COL_B_Walk": true,
+  "COL_B_Edge": true,
+  "COL_C_Walk": true,
+  "COL_C_Edge": true
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "editor": "6000.3.21f1",
+  "required_editor": "6000.3.21f1",
+  "sdk": "4.0.46",
+  "urp_requested": "17.4.0",
+  "urp_builtin": "17.3.0",
+  "urp_resolved": "17.3.0",
+  "android": true,
+  "windows": true,
+  "existing_assemblies": [
+    "BS.SDK.dll",
+    "Unity.RenderPipelines.Universal.Runtime.dll"
+  ],
+  "build_verified": false
+}

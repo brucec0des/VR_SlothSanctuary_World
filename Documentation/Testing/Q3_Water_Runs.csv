@@ -1,0 +1,9 @@
+Device,Lighting,Variant,State,Build,Render_scale,Duration_s,CPU_p95_ms,CPU_p99_ms,GPU_p95_ms,GPU_p99_ms,Dropped_frames,Batches,Temperature,Visual_issues,Decision
+Quest 3,Day,Original mobile reference,Pending,,,,,,,,,,,,
+Quest 3,Day,PBR no probe,Pending,,,,,,,,,,,,
+Quest 3,Day,PBR with baked probe,Pending,,,,,,,,,,,,
+Quest 3,Day,PBR probe plus glints,Pending,,,,,,,,,,,,
+Quest 3,Night,Original mobile reference,Pending,,,,,,,,,,,,
+Quest 3,Night,PBR no probe,Pending,,,,,,,,,,,,
+Quest 3,Night,PBR with baked probe,Pending,,,,,,,,,,,,
+Quest 3,Night,PBR probe plus glints,Pending,,,,,,,,,,,,

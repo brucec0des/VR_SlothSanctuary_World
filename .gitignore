@@ -44,3 +44,7 @@ dontuploadmepassword*
 .env
 .env.*
 !.env.example
+
+# Local Unity evidence logs (contain machine paths) stay out of the public repository
+/Unity Project/BaselineEvidence/
+/Unity Project/BaselineEvidence.meta

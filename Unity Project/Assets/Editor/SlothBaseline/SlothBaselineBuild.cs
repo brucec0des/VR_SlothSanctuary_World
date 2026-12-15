@@ -142,7 +142,10 @@ public static class SlothBaselineBuild
         const string descriptionName = "SlothSanctuaryBaseline";
         string webRoot = Path.Combine(projectRoot, "Assets", "WebRoot");
         int code = 4;
+        // Basis switches to Mono for the bundle build, which drops ARM64; restore both as the SDK's object builder does.
         var androidArch = PlayerSettings.Android.targetArchitectures;
+        var backends = new[] { UnityEditor.Build.NamedBuildTarget.Android, UnityEditor.Build.NamedBuildTarget.Standalone }
+            .Select(t => (t, b: PlayerSettings.GetScriptingBackend(t))).ToList();
         var sw = System.Diagnostics.Stopwatch.StartNew();
         try
         {
@@ -196,6 +199,8 @@ public static class SlothBaselineBuild
             catch (Exception e) { Line("Marker cleanup: " + e.Message); }
             BasisAssetBundleObject.AssetBundleObject = origSettingsPath;
             AssetDatabase.DeleteAsset(tempSettings);
+            foreach (var (t, b) in backends)
+                if (PlayerSettings.GetScriptingBackend(t) != b) { Line($"Restored {t.TargetName} scripting backend -> {b}"); PlayerSettings.SetScriptingBackend(t, b); AssetDatabase.SaveAssets(); }
             if (PlayerSettings.Android.targetArchitectures != androidArch) { Line($"Restored Android architectures {PlayerSettings.Android.targetArchitectures} -> {androidArch}"); PlayerSettings.Android.targetArchitectures = androidArch; AssetDatabase.SaveAssets(); }
         }
         return code;

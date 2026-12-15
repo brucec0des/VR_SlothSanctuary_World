@@ -1,5 +1,5 @@
 // Import rules for the Q3-07 rill terrace exchange assets (Quest3/Water/TEST.md, steps 2 and 5).
-// Applies only under Assets/SlothSanctuary/Q3_Terrace/.
+// Applies only under Assets/SlothSanctuary/Q3_Terrace/ and Assets/SlothSanctuary/Seedwing/ (Seedwing Quest_Test.md, step 2).
 using UnityEditor;
 using UnityEngine;
 
@@ -8,10 +8,12 @@ namespace SlothSanctuary.EditorTools
     public class Q3TerraceImport : AssetPostprocessor
     {
         public const string Root = "Assets/SlothSanctuary/Q3_Terrace/";
+        public const string SeedwingRoot = "Assets/SlothSanctuary/Seedwing/";
+        bool Ours => assetPath.StartsWith(Root) || assetPath.StartsWith(SeedwingRoot);
 
         void OnPreprocessModel()
         {
-            if (!assetPath.StartsWith(Root)) return;
+            if (!Ours) return;
             var m = (ModelImporter)assetImporter;
             m.useFileScale = true;
             m.globalScale = 1f;
@@ -38,7 +40,7 @@ namespace SlothSanctuary.EditorTools
 
         void OnPreprocessTexture()
         {
-            if (!assetPath.StartsWith(Root)) return;
+            if (!Ours) return;
             var t = (TextureImporter)assetImporter;
             string file = System.IO.Path.GetFileNameWithoutExtension(assetPath);
             bool normal = file == "TEX_Q3_RippleN" || file == "TEX_Normal";

@@ -18,7 +18,7 @@ using UnityEngine.Rendering;
 
 namespace SlothSanctuary.EditorTools
 {
-    public static class Q3TerraceSetup
+    public static partial class Q3TerraceSetup
     {
         const string Root = Q3TerraceImport.Root;
         const string MatDir = Root + "Materials/";
@@ -47,7 +47,9 @@ namespace SlothSanctuary.EditorTools
         {
             ["MAT_Q3_Surface"] = new Slot { Shader = MobileShaders.PBR, Mode = MobileShaders.RenderMode.Transparent, BaseMap = "TEX_Q3_Skin", BumpMap = "TEX_Q3_RippleN",
                 BumpScale = 1.17f, Smoothness = 0.885f, Reflect = true, Day = Lin(0.88f, 0.89f, 0.84f, 0.68f), Night = Lin(0.33f, 0.48f, 0.65f, 0.59f) },
-            ["MAT_Q3_Interior"] = new Slot { Shader = MobileShaders.Unlit, Mode = MobileShaders.RenderMode.Opaque, BaseMap = "TEX_Q3_Soft", VertexColor = true,
+            // Two-sided: most of the pool and spa lining floors are exported facing down, so with back-face culling
+            // the floor vanished and the eye saw through to the dark ground below. Unlit ignores normals.
+            ["MAT_Q3_Interior"] = new Slot { Shader = MobileShaders.Unlit, Mode = MobileShaders.RenderMode.Opaque, BaseMap = "TEX_Q3_Soft", VertexColor = true, TwoSided = true,
                 Scroll = new Vector2(0.018f, -0.012f), Day = Lin(0.98f, 1.0f, 0.87f), Night = Lin(0.13f, 0.6f, 0.87f) },
             ["MAT_Q3_Runoff"] = new Slot { Shader = MobileShaders.Unlit, Mode = MobileShaders.RenderMode.Opaque, BaseMap = "TEX_Q3_Flow", VertexColor = true, TwoSided = true,
                 Scroll = new Vector2(0.004f, 0.34f), Day = Lin(0.84f, 1.0f, 0.98f), Night = Lin(0.09f, 0.54f, 0.78f) },
@@ -62,12 +64,17 @@ namespace SlothSanctuary.EditorTools
             ["MAT_Mobile_Cliff"] = Shared(0.085f, 3.3f, 0.76f),
             // "Original mobile reference" water surface for Water_Runs.csv row 1 and 5.
             ["MAT_Mobile_Water"] = Shared(0.15f, 2.6f, 0.14f),
+            // Seedwing section (same Materials.json): the bridge has no normal map, foliage is two-sided.
+            ["MAT_Mobile_Bridge"] = Shared(1.45f, 6.0f, 0.5f, normal: false),
+            ["MAT_Mobile_Seat"] = Shared(0.16f, 3.0f, 0.48f),
+            ["MAT_Mobile_Forest"] = Shared(0.085f, 3.3f, 0.55f, twoSided: true),
         };
 
-        static Slot Shared(float emitDay, float emitNight, float roughness) => new Slot
+        // Integration notes: normal map at about 0.62 strength, smoothness = 1 - roughness, metallic 0.
+        static Slot Shared(float emitDay, float emitNight, float roughness, bool normal = true, bool twoSided = false) => new Slot
         {
-            Shader = MobileShaders.StandardLit, Mode = MobileShaders.RenderMode.Opaque, BaseMap = "TEX_Surface", BumpMap = "TEX_Normal", EmissionMap = "TEX_Light",
-            VertexColor = true, BumpScale = 1, Smoothness = 1 - roughness, Day = Color.white, Night = Color.white,
+            Shader = MobileShaders.StandardLit, Mode = MobileShaders.RenderMode.Opaque, BaseMap = "TEX_Surface", BumpMap = normal ? "TEX_Normal" : null, EmissionMap = "TEX_Light",
+            VertexColor = true, BumpScale = 0.62f, Smoothness = 1 - roughness, Day = Color.white, Night = Color.white, TwoSided = twoSided,
             EmitDay = Color.white * emitDay, EmitNight = Color.white * emitNight,
         };
 
@@ -133,6 +140,11 @@ namespace SlothSanctuary.EditorTools
             var terrace = Instantiate(TerraceFbx, root.transform);
             var glints = Instantiate(GlintsFbx, root.transform);
             var cols = Instantiate(CollisionsFbx, root.transform);
+            RemapModelMaterials(SeedwingFbx, "Day");
+            var seedRoot = new GameObject("Seedwing_Section"); seedRoot.transform.SetParent(root.transform); seedRoot.transform.position = SeedwingOffset;
+            var seed = Instantiate(SeedwingFbx, seedRoot.transform);
+            var scols = Instantiate(SeedwingCollisionsFbx, seedRoot.transform);
+            string validation = Validate(terrace, glints, cols, seed, scols); // import fidelity, before any test-rig change
             foreach (var t in terrace.GetComponentsInChildren<Transform>()) GameObjectUtility.SetStaticEditorFlags(t.gameObject, StaticEditorFlags.BatchingStatic | StaticEditorFlags.OccluderStatic | StaticEditorFlags.OccludeeStatic | StaticEditorFlags.ReflectionProbeStatic);
             foreach (var n in new[] { "ENV_06_rainwater_skin", "ENV_06_spa_water" }) SetLayer(Find(terrace, n), WaterLayer);
             foreach (var r in glints.GetComponentsInChildren<Renderer>()) r.gameObject.layer = WaterLayer;
@@ -140,6 +152,10 @@ namespace SlothSanctuary.EditorTools
 
             var report = new StringBuilder();
             ConfigureCollisions(cols, report);
+            ConfigureCollisions(scols, report);
+            report.Append(JoinSeedwing(root, terrace, cols, seed, scols));
+            report.Append(FixPoolRim(terrace));
+            report.Append(MakeNightLining(terrace));
 
             // Sun / moon: one realtime directional light is the shaders' per-pixel main light.
             var sun = new GameObject("Main_Light").AddComponent<Light>();
@@ -164,7 +180,7 @@ namespace SlothSanctuary.EditorTools
             foreach (var n in new[] { "ENV_06_Rill_Lining", "ENV_06_carved_pool_bowl" })
             {
                 var bowl = Find(terrace, n);
-                var bowlCol = bowl.AddComponent<MeshCollider>(); bowlCol.sharedMesh = bowl.GetComponent<MeshFilter>().sharedMesh;
+                var bowlCol = bowl.AddComponent<MeshCollider>(); bowlCol.sharedMesh = DoubleSided(bowl.GetComponent<MeshFilter>().sharedMesh);
                 Physics.SyncTransforms();
                 var c = Find(terrace, "ENV_06_rainwater_skin").GetComponent<Renderer>().bounds.center;
                 bool found = bowlCol.Raycast(new Ray(c + Vector3.up * 2, Vector3.down), out var h, 30f);
@@ -180,7 +196,8 @@ namespace SlothSanctuary.EditorTools
             spawn.AddComponent<BSSpawn>();
             PlaceSpawn(spawn.transform, cols);
 
-            report.Insert(0, Validate(terrace, glints, cols));
+            report.Append(NavCheck(root, spawn.transform));
+            report.Insert(0, validation);
             EditorSceneManager.SaveScene(scene, ScenePath);
             ApplyVariant("Day", "PBR_Probe");
             File.WriteAllText(Path.Combine(EvidenceDir, "q3_import_validation.txt"), report.ToString());
@@ -294,6 +311,7 @@ namespace SlothSanctuary.EditorTools
                 r.sharedMaterials = mats;
             }
 
+            ApplyLining(root, lighting);
             var glints = root.transform.Cast<Transform>().First(t => t.name == "Q3_Optional_Glints").gameObject;
             glints.SetActive(variant == "PBR_Probe_Glints");
             var surface = MaterialFor("MAT_Q3_Surface", lighting);
@@ -352,14 +370,20 @@ namespace SlothSanctuary.EditorTools
                 ("A_Spawn", spawn.position + Vector3.up * 1.6f, edge),
                 ("B_SpaStair", spa + new Vector3(0.6f, 1.25f, 2.3f), pool + Vector3.down * 0.3f),
                 ("C_Overflow", edge + new Vector3(1.5f, 1.9f, 1.2f), spa),
+                ("D_Rim", pool + new Vector3(0, 0.9f, 3.5f), new Vector3(pool.x, pool.y, pool.z - 4.3f)),
+                ("E_Bridge", BridgeEnd + new Vector3(-0.6f, 1.6f, -1.2f), BridgeStart + Vector3.up * 1.2f),
+                ("F_Lounge", BridgeStart + new Vector3(0.2f, 1.6f, -0.6f), C("INT_Seedwing_Swing_A") + Vector3.down * 0.6f),
+                ("G_Forest", BridgeStart + new Vector3(-1.5f, 1.6f, 1.0f), BridgeStart + new Vector3(8f, 4f, 12f)),
             };
             string dir = Path.Combine(EvidenceDir, "Screens"); Directory.CreateDirectory(dir);
+            ShaderUtil.allowAsyncCompilation = false; // no placeholder shaders in the stills
             var camGo = new GameObject("TEMP_CaptureCamera"); var cam = camGo.AddComponent<Camera>();
             cam.fieldOfView = 90; cam.nearClipPlane = 0.05f; cam.farClipPlane = 400; cam.allowMSAA = true;
             cam.clearFlags = CameraClearFlags.SolidColor;
             cam.backgroundColor = lighting == "Day" ? new Color(0.70f, 0.82f, 0.86f) : new Color(0.02f, 0.05f, 0.10f);
             var rt = new RenderTexture(1600, 1200, 24, RenderTextureFormat.ARGB32, RenderTextureReadWrite.sRGB) { antiAliasing = 4 };
             cam.targetTexture = rt;
+            camGo.transform.position = views[0].eye; camGo.transform.LookAt(views[0].look); cam.Render(); // warm-up frame
             foreach (var v in views)
             {
                 camGo.transform.position = v.eye; camGo.transform.LookAt(v.look);
@@ -480,7 +504,7 @@ namespace SlothSanctuary.EditorTools
         }
 
         // ---------- Validation against Exchange.json totals ----------
-        static string Validate(GameObject terrace, GameObject glints, GameObject cols)
+        static string Validate(GameObject terrace, GameObject glints, GameObject cols, GameObject seed, GameObject scols)
         {
             var sb = new StringBuilder();
             void Section(string label, GameObject go, int expectMeshes, int expectPlaced, int expectUnique, int expectMats)
@@ -518,6 +542,8 @@ namespace SlothSanctuary.EditorTools
             Section("Terrace", terrace, 51, 26562, 23479, 7);
             Section("Optional_Glints", glints, 2, 120, 120, 1);
             Section("Collisions", cols, 11, 1132, 1132, 0);
+            Section("Seedwing", seed, 81, 79434, 72416, 6);
+            Section("Seedwing_Collisions", scols, 6, 892, 892, 0);
             return sb.ToString();
         }
     }

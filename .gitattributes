@@ -6,3 +6,4 @@
 *.unitypackage filter=lfs diff=lfs merge=lfs -text
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
+"Unity Project/Assets/SlothSanctuary/**/Derived/*.asset" filter=lfs diff=lfs merge=lfs -text

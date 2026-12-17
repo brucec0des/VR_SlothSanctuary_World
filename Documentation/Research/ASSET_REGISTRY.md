@@ -24,3 +24,5 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 [Orinoco noon](https://freesound.org/people/missteik/sounds/259510/) and [Ecuador at night](https://freesound.org/people/pmoss2/sounds/516157/), both $0 and CC0 as listed individually. [Audio findings](ENVIRONMENTAL_AUDIO.md) record author, format, import and test notes. Originals not archived; compatibility and memory unmeasured.
 
 - [Blue Nebulae 1](https://www.spacespheremaps.com/blue-nebulae-spheremaps/) (Space Spheremaps, $0, publisher CC0 with separate no-AI-training/no-scraping site terms): 10,000×5,000 RGB PNG master; 11,873,998 bytes. Original and provenance archived in Asset Library / 03 — Skyboxes, checksum read back. [Day/night notes](DAY_NIGHT_CYCLE.md) specify the 2K derivative test; not used in production and Quest behavior unverified.
+
+- **Blue Nebulae 1 Quest test derivative**: 2048×1024 RGB PNG, 921,840 bytes; source and rights as above, resized with horizontal wrapping. Verified in Asset Library / 03 — Skyboxes with separate provenance. Candidate for the world sky API, not deployed; [test and estimated runtime cost](DAY_NIGHT_CYCLE.md).

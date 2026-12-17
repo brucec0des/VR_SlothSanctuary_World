@@ -18,3 +18,7 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 ### First-pass spatial waterfall candidates
 
 - [Small Cascade #0507](https://bigsoundbank.com/small-cascade-s0507.html) and [Small waterfall #0219](https://bigsoundbank.com/small-waterfall-2-s0219.html), CC0, $0. Mono WAV originals plus provenance in Asset Library / 04 — Environmental Audio; upload SHA-256 confirmed. [Audio notes](ENVIRONMENTAL_AUDIO.md) give exact PCM specs, import steps and test gate. For this audio-only pair, triangle count and textures are not applicable. No required plugin dependency beyond the existing native audio setup; pinned SDK and Quest playback pending.
+
+### Day and night rainforest beds (source-verified candidates)
+
+[Orinoco noon](https://freesound.org/people/missteik/sounds/259510/) and [Ecuador at night](https://freesound.org/people/pmoss2/sounds/516157/), both $0 and CC0 as listed individually. [Audio findings](ENVIRONMENTAL_AUDIO.md) record author, format, import and test notes. Originals not archived; compatibility and memory unmeasured.

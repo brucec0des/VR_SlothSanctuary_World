@@ -1,3 +1,7 @@
 # Publication
 
 [Current SideQuest publishing docs](https://altvr.app/docs/building-in-unity/publishing) place name, description, images, capacity and visibility under **Edit world** on altvr.app. New Builder worlds start Private; only Public worlds appear in the directory. Avoid enabling Public as a test shortcut. WebRoot uploads are public files regardless of admission settings; keep secrets and restricted originals out. The documentation's 50 MB per listed web-file upload is **not** evidence of a combined world-bundle cap. Exact artwork dimensions, size/crop rules, and any separate loading-screen image requirements remain unverified. Next: inspect the verified project's Edit world image controls read-only before producing final artwork.
+
+### Artwork readiness
+
+[Official publishing docs](https://altvr.app/docs/building-in-unity/publishing) confirm world images are managed on the world's **Edit world** page. The public docs and Builder reference do not establish exact accepted dimensions, file formats or crop behavior. The archived triangular legacy image is not a requirement for the current editor. Keep an editable master with a focal point near center; defer the exact export size until inspecting the uploader in a private test world. Verify actual crop/alpha behavior both in the listing and in the headset before any public release. No image was uploaded and no visibility changed.

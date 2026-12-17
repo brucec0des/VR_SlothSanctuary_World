@@ -25,3 +25,14 @@ Sources explicitly permit redistribution and adaptation without required attribu
 - Night: [Tropical Ambience Night Ecuador](https://freesound.org/people/pmoss2/sounds/516157/), pmoss2; source licenses CC0 ($0). Listed WAV: 76.9 s, mono, 48 kHz, 24-bit, 10.6 MB. Recordist describes a farm near jungle and a river, not pristine forest. Check the existing waterfall mix for masking before using it.
 
 The original bytes, loop points, fit, and runtime memory are unverified; no archive or import. CC0 permits redistribution and adaptation; attribution optional. Neither has geometry or textures or needs a third-party Unity package. Prefer one audible bed at a time plus the separate spatial waterfall. Compare short crossfades and a single-bed switch on the target client, including a visitor joining mid-cycle.
+
+## Approved source queue triage
+
+| Source | Terms checked | Original listing | Next action |
+| --- | --- | --- | --- |
+| [Rainforest Mata Atlântica](https://freesound.org/people/Fenodyrie/sounds/673163/) | CC0, $0; Fenodyrie; no required attribution | Stereo 24-bit WAV at 48 kHz, 5:15.875, 86.8 MB | First approved daytime choice to audition. Keep original separate from a shorter loop derivative. |
+| [Rainforest Morning Chorus](https://freesound.org/people/digifishmusic/sounds/57608/) | CC BY 4.0, $0; digifishmusic; credit, license and changes required | Stereo 16-bit WAV at 44.1 kHz, 2:33.099, 25.8 MB | Secondary day option if original download is available. |
+| [Daytime Tropical Forest](https://freesound.org/people/tim.kahn/sounds/813632/) | CC BY 4.0, $0; Tim Kahn; same credit requirements | Stereo 24-bit FLAC at 48 kHz, 77:33.970, 748.7 MB | Defer bulk download; the shorter approved candidates are enough for the pilot. |
+| [Night Woods](https://pixabay.com/sound-effects/nature-night-woods-7012/) | $0, linked Pixabay Content License, not CC0 | Original format and bytes not verified | Review exact terms before separately distributing or archiving an original. Prefer the verified CC0 Ecuador recording if its original is obtainable. |
+
+All audio sizes above are publisher metadata, not decoded Unity memory; no originals from this table were archived and no import or headset playback verified. Two direct-download night recordings from BigSoundBank were rejected for the pilot: the source descriptions disclose far-off highway noise (#0555) or winter road ambience (#0621). Avoid downloading them simply to fill the library.

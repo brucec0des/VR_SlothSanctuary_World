@@ -11,3 +11,5 @@ No dedicated water shader is listed in the [official BS/Mobile shader inventory]
 ## Preserve the existing water before trying replacements
 
 If the current pilot already shows reflections and caustics on the headset, keep that setup as the A/B baseline. The opaque test above is a fallback for a missing or incompatible effect, not an instruction to replace working water. First compare a closer, more continuous waterfall silhouette on the same view. Change only one effect at a time and keep the current version if the new version costs GPU time without visibly improving the fall.
+
+The isolated terrace test already has a portable native water configuration: BS/Mobile/PBR for the transparent rippled surface; BS/Mobile/Unlit with base-map UV scroll for the opaque interior/runoff. Reuse that baseline for the closest waterfall view. Geometry and configuration were read, not exported or tested again. Use a simpler opaque fallback only if the native effect fails on the target client or misses the frame budget.

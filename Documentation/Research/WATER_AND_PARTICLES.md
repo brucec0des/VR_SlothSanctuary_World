@@ -7,3 +7,7 @@ No dedicated water shader is listed in the [official BS/Mobile shader inventory]
 1. Start with an opaque turquoise surface and bright rim. Export and inspect from the pool edge and seated inside; check depth and tiling before adding motion.
 2. Add one localized turbulence patch or narrow waterfall layer, not a full second transparent surface. Test that it animates in the visitor client, then measure GPU time looking along the widest stretch of water.
 3. Test bubbles, caustics and steam individually. Keep steam close to its emitter; turn it off for the baseline and compare the worst-case surface overlap. No particle budget or headset result has been validated.
+
+## Preserve the existing water before trying replacements
+
+If the current pilot already shows reflections and caustics on the headset, keep that setup as the A/B baseline. The opaque test above is a fallback for a missing or incompatible effect, not an instruction to replace working water. First compare a closer, more continuous waterfall silhouette on the same view. Change only one effect at a time and keep the current version if the new version costs GPU time without visibly improving the fall.

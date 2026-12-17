@@ -7,3 +7,12 @@ The [SideQuest BS Audio Source docs](https://altvr.app/docs/components/audio) di
 - [bruce965 404010](https://freesound.org/people/bruce965/sounds/404010/): 10 s, listed 1.3 MB, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); if acquired/distributed, retain source, artist, license and indicate modifications. Prefer the CC0 options first.
 
 All three are no-cost candidates; source/license verified on creator pages, original bytes not yet acquired. Next: retrieve the authorized original download (not the hosted preview) and verify file metadata, then keep originals and provenance together in Environmental Audio. Texture/geometry metrics do not apply.
+
+## Original mono waterfall WAVs available for import
+
+| Recording | Author / license | Verified WAV header | Original size |
+| --- | --- | --- | --- |
+| [Small Cascade](https://bigsoundbank.com/small-cascade-s0507.html) ([WAV](https://bigsoundbank.com/UPLOAD/bwf-en/0507.wav)) | Joseph Sardin; CC0, $0 | 28.491 s, mono PCM, 48 kHz, 16-bit | 2,736,234 bytes |
+| [Small waterfall #2](https://bigsoundbank.com/small-waterfall-2-s0219.html) ([WAV](https://bigsoundbank.com/UPLOAD/bwf-en/0219.wav)) | gamin; CC0, $0 | 45.012 s, mono PCM, 44.1 kHz, 16-bit | 3,971,130 bytes |
+
+Sources explicitly permit redistribution and adaptation without required attribution. Unmodified WAVs archived in Asset Library / 04 — Environmental Audio; the Drive hashes match the downloaded originals. For the scratch world, place one native spatial emitter at the impact point. Audition the candidates at the pool edge and lounge, set a falloff that leaves conversation intelligible, and verify seamless looping with a separately trimmed derivative. Compare Decompress on Load versus compressed playback on Android to balance memory and decode cost; the original-file sizes are not Unity runtime memory. Geometry/texture requirements: none. Pinned SDK import, Quest spatial playback and listening fit are not tested. Earlier Freesound candidates remain source/license verified only.

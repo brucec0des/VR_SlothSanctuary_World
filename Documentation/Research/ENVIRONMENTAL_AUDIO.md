@@ -1,3 +1,9 @@
 # Environmental audio
 
-Pending: reconcile the existing owner-approved acquisition queue with the library and verify the exact source file and license for each audio candidate before archive.
+The [SideQuest BS Audio Source docs](https://altvr.app/docs/components/audio) distinguish a 2D bed from a positional source. For an isolated test, set spatial blend to 1 on a waterfall loop at the emitter and verify level and falloff across the approach and far boundary. Keep a distinct ambience bed rather than duplicating the same stereo loop at every emitter. Compare with and without the layer on Quest; confirm loops join cleanly and import settings, active voice count and memory are measured before scaling. No extra audio plugin needed for the native path. Supported in current public docs; locked SDK/export and Quest behavior not yet tested.
+
+- [Nox_Sound 637082](https://freesound.org/people/Nox_Sound/sounds/637082/): ~30 s stereo WAV, 24-bit, listed 8.2 MB; page description and technical sample-rate metadata disagree. Determine actual sample rate from the original header. Creator page marks CC0. Primary loop candidate; retain stereo original and qualify any spatialized derivative separately.
+- [Nox_Sound 511078](https://freesound.org/people/Nox_Sound/sounds/511078/): ~29.25 s, listed 8.0 MB, creator page marks CC0. Alternate candidate; original header and seam not inspected.
+- [bruce965 404010](https://freesound.org/people/bruce965/sounds/404010/): 10 s, listed 1.3 MB, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); if acquired/distributed, retain source, artist, license and indicate modifications. Prefer the CC0 options first.
+
+All three are no-cost candidates; source/license verified on creator pages, original bytes not yet acquired. Next: retrieve the authorized original download (not the hosted preview) and verify file metadata, then keep originals and provenance together in Environmental Audio. Texture/geometry metrics do not apply.

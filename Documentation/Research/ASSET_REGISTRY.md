@@ -5,3 +5,12 @@
 [Creator-posted download](https://poly.pizza/m/A6cKJYFsIb), $0, FBX/glTF. The source labels it CC0 under the [CC0 1.0 dedication](https://creativecommons.org/publicdomain/zero/1.0/); copying, modification and redistribution generally permitted under the dedication without attribution. Keep artist, source and license with the archive. Not a visual selection or replacement for existing foliage. Actual file, triangles, LODs, materials and texture resolution not inspected; memory and performance unknown. No Drive copy or link yet.
 
 Prefer the built-in Unity FBX importer (no additional package). First check the existing vegetation assets and archive for duplicates; evaluate only if no reusable equivalent. In a scratch scene inspect mesh triangles/materials per LOD, remap any material to a host-supported one, validate with the Builder, and compare a repeatable density sweep on Quest 3 with shadows off/on. No native SDK dependency for the mesh; Altspace Builder acceptance and device performance untested.
+
+## Owner-selected daytime HDRIs — original 2K variants archived
+
+| Source | Exact original archived | Source size | Verified SHA-256 |
+| --- | --- | ---: | --- |
+| [Rainforest Trail](https://polyhaven.com/a/rainforest_trail) | `rainforest_trail_2k.hdr` | 7,671,316 bytes | `2e90cae8db4d85d50040d4e57bd1448d7ddc29d2f795c902896763fd4011cee0` |
+| [Nature Reserve Forest](https://polyhaven.com/a/nature_reserve_forest) | `nature_reserve_forest_2k.hdr` | 7,457,457 bytes | `82f0bc12d7e5b8c2bc76652dd0275f9bb45f1c1962ddb4343cdf5abd7777e1bd` |
+
+Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribution/modification permitted for the assets themselves; this does not cover site imagery or branding. Both are unmodified publisher variants, Radiance 2048×1024. Publisher MD5s matched; no third-party binaries in Git. Private project Asset Library → **03 — Skyboxes** contains both originals and `Poly_Haven_Forest_HDRI_Provenance.txt`; verified private links are in the project research Activity, not this public repo. No polygon count or additional Unity package for the textures. Import a scratch copy as a cubemap or through the host-supported skybox path; check output after Builder export. A 2048×1024 equirectangular texture with mips would be ~21.3 MiB at RGBAHalf before generated cubemap/probe copies, not the disk cost or measured Quest memory. Use one trial panorama at a time and verify actual imported face resolution/format, sky selection behavior and device cost.

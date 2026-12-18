@@ -36,3 +36,9 @@ The original bytes, loop points, fit, and runtime memory are unverified; no arch
 | [Night Woods](https://pixabay.com/sound-effects/nature-night-woods-7012/) | $0, linked Pixabay Content License, not CC0 | Original format and bytes not verified | Review exact terms before separately distributing or archiving an original. Prefer the verified CC0 Ecuador recording if its original is obtainable. |
 
 All audio sizes above are publisher metadata, not decoded Unity memory; no originals from this table were archived and no import or headset playback verified. Two direct-download night recordings from BigSoundBank were rejected for the pilot: the source descriptions disclose far-off highway noise (#0555) or winter road ambience (#0621). Avoid downloading them simply to fill the library.
+
+## Ready for audition: a small daytime fallback
+
+[Walk in the rainforest](https://commons.wikimedia.org/wiki/File:Walk_in_the_rainforest.ogg), by ezwa, is a field recording from Guadeloupe. The source records the author's public-domain dedication, $0. The 460,110-byte Commons upload decodes as mono Vorbis at 44.1 kHz and lasts 30.511 s. It is the original file in the Commons archive, not the upstream PDSounds MP3. Unmodified Ogg and provenance are archived in Asset Library / 04 — Environmental Audio and SHA-256 verified.
+
+Use as a temporary low-volume background bed while finding a preferred longer recording. Check for footsteps, obvious repetition and clashes with waterfall or conversation before approval. Test whether the pinned Unity import accepts the Ogg container; if needed decode the audio stream once to a separate PCM WAV for editing, preserving the archived source. As mono float PCM, the decoded sample data would be about 5.13 MiB before engine overhead, not 460 KB. No third-party Unity dependency, geometry, texture or headset test.

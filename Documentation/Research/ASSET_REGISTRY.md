@@ -26,3 +26,5 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 - [Blue Nebulae 1](https://www.spacespheremaps.com/blue-nebulae-spheremaps/) (Space Spheremaps, $0, publisher CC0 with separate no-AI-training/no-scraping site terms): 10,000×5,000 RGB PNG master; 11,873,998 bytes. Original and provenance archived in Asset Library / 03 — Skyboxes, checksum read back. [Day/night notes](DAY_NIGHT_CYCLE.md) specify the 2K derivative test; not used in production and Quest behavior unverified.
 
 - **Blue Nebulae 1 Quest test derivative**: 2048×1024 RGB PNG, 921,840 bytes; source and rights as above, resized with horizontal wrapping. Verified in Asset Library / 03 — Skyboxes with separate provenance. Candidate for the world sky API, not deployed; [test and estimated runtime cost](DAY_NIGHT_CYCLE.md).
+
+- [Walk in the rainforest](https://commons.wikimedia.org/wiki/File:Walk_in_the_rainforest.ogg) by ezwa, public-domain dedication recorded by source; $0. Verified Commons upload: 460,110-byte mono Vorbis Ogg, 44.1 kHz, 30.511 s. Archived with provenance in 04 — Environmental Audio. [Import caveats and test](ENVIRONMENTAL_AUDIO.md).

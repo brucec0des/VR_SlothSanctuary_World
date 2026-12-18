@@ -15,3 +15,13 @@ Use the SDK's built-in [Spawner Object](https://altvr.app/docs/components/specia
 3. Stop after the prop pickup works as a Quest visitor. Add serving choices, stateful consumption, or marshmallow heating as separate tests; native spawning does not implement them. Do not buy or import a generic bartender framework before verifying it works under the world SDK.
 
 Cost: $0 incremental; no extra package. Geometry/texture and redistribution depend on the chosen art; use existing assets with verified rights. Expect dynamic physics and bandwidth to rise with live copies; no device measurements. Official resources point to built-in samples and a community channel, but no compatible, redistributable complete bartender prefab was established.
+
+## Cornhole: prove prop contact before shared scoring
+
+Use one throwable synced rigidbody, one board collider and one child trigger for the hole. The [official ColliderEvents docs](https://altvr.app/docs/components/physics?id=colliderevents) distinguish object events from player-only scene contact events and require at least one Rigidbody. Start with the **hole object's** `trigger-enter` and only log a known bag ID; do not increment a score from the scene-wide player contact or every client's local simulation.
+
+1. Start with a neutral scratch board and one simple bag collider. Disable incidental proximity/collision ownership transfer for the bag when appropriate, then check grab, release and landing with a second visitor standing nearby.
+2. Test bag, hand, avatar and duplicate-enter cases. Check whether the evaluating client sees the remote bag event and identifies the same stable bag ID. If not, leave scoring manual rather than guessing from a client-reported collision.
+3. Once verified, use a single scorer and a round/throw ID to deduplicate; test re-entry, owner departure, reset and late join. For one match in one room, use **space state**, not cross-overflow world state. [Protected writes](https://altvr.app/docs/javascript-api/scene-api?id=what-quotprotectedquot-means) require the verified role; do not treat public keys or client flags as trusted scores. Use an opt-in manual referee fallback if there is no eligible authority. This is a test protocol, not a verified automated scoreboard.
+
+Cost $0 incremental; no shop prefab, added textures or external Unity package. Production art polygon count and runtime costs not assessed. Test two ordinary visitors before expanding to beach balls, multiplayer scoreboards or timed consumables.

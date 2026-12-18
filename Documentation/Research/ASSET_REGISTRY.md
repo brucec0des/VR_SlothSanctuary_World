@@ -28,3 +28,5 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 - **Blue Nebulae 1 Quest test derivative**: 2048×1024 RGB PNG, 921,840 bytes; source and rights as above, resized with horizontal wrapping. Verified in Asset Library / 03 — Skyboxes with separate provenance. Candidate for the world sky API, not deployed; [test and estimated runtime cost](DAY_NIGHT_CYCLE.md).
 
 - [Walk in the rainforest](https://commons.wikimedia.org/wiki/File:Walk_in_the_rainforest.ogg) by ezwa, public-domain dedication recorded by source; $0. Verified Commons upload: 460,110-byte mono Vorbis Ogg, 44.1 kHz, 30.511 s. Archived with provenance in 04 — Environmental Audio. [Import caveats and test](ENVIRONMENTAL_AUDIO.md).
+
+- **Not acquired:** [ChiliMilk URP_Water](https://github.com/ChiliMilk/URP_Water) (MIT; verified depth/opaque graph dependency) and [PolyOne Free Pack](https://assetstore.unity.com/packages/vfx/shaders/free-pack-water-shader-urp-352382) (Asset Store EULA; no verified Creator SDK import). [Water decision notes](WATER_AND_PARTICLES.md) favor retaining the native terrace setup.

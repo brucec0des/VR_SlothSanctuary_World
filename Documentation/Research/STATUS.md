@@ -2,7 +2,7 @@
 
 ## Ready for the next build
 
-Start with the [three-gate build handoff](README.md#first-build-handoff). The unchanged isolated export is the blocking next step; optional assets and experiments need not delay it.
+Start with the [three-gate build handoff](README.md#first-build-handoff). A fresh unchanged isolated export is the blocking next step: the existing bundle file predates the current terrace scene save. Optional assets and experiments need not delay it.
 
 1. **Pin the baseline:** Unity 6000.3.21f1, Creator SDK 4.0.46; installed URP 17.3.0 vs 17.4.0 requested by the SDK. Do not change production to resolve a version discrepancy before checking the isolated export. Retain Android Forward and a fixed origin; the pilot path data does not justify a floating-origin system. See [optimization](OPTIMIZATION.md) and [private QA](PUBLICATION.md).
 2. **Reuse the isolated terrace:** 65 named vegetation objects, 17 serialized LODGroups and existing native pool/water materials. Qualify Grove_15 and the waterfall; then check the six dense cells, one emission-map import variant, and steam re-entry separately before buying or redesigning assets. [Vegetation](VEGETATION.md) · [Water and steam](WATER_AND_PARTICLES.md).

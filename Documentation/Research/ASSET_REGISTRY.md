@@ -30,3 +30,6 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 - [Walk in the rainforest](https://commons.wikimedia.org/wiki/File:Walk_in_the_rainforest.ogg) by ezwa, public-domain dedication recorded by source; $0. Verified Commons upload: 460,110-byte mono Vorbis Ogg, 44.1 kHz, 30.511 s. Archived with provenance in 04 — Environmental Audio. [Import caveats and test](ENVIRONMENTAL_AUDIO.md).
 
 - **Not acquired:** [ChiliMilk URP_Water](https://github.com/ChiliMilk/URP_Water) (MIT; verified depth/opaque graph dependency) and [PolyOne Free Pack](https://assetstore.unity.com/packages/vfx/shaders/free-pack-water-shader-urp-352382) (Asset Store EULA; no verified Creator SDK import). [Water decision notes](WATER_AND_PARTICLES.md) favor retaining the native terrace setup.
+
+- [Quaternius Soda](https://poly.pizza/m/IqXSdKUMnY), $0, CC0, verified GLB 2.0: 472 triangles, two materials, no texture images. Archived in 06 — Interactive Props with provenance. [Native spawner pairing](INTERACTIVE_PREFABS.md); Unity and Quest tests remain.
+- [Quaternius Palm](https://poly.pizza/m/A6cKJYFsIb), $0, CC0: verified 3,134 triangles, one 1024×1024 texture, no authored LOD in the download. [Not for repeat planting](VEGETATION.md); no archive.

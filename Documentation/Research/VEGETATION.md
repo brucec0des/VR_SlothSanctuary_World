@@ -14,3 +14,7 @@ The [archive review](REFERENCE_WORLDS.md) favors a dense hanging silhouette with
 ## Existing terrace scene verified
 
 The existing isolated Unity terrace scene already contains 65 named vegetation objects and 17 serialized Unity LODGroup components. All three named VEG_Grove_15 levels are present. These are scene/serialization counts, not a count of distinct meshes or rendered objects. Test this cell in place in a scratch copy; do not rebuild or purchase substitute foliage just to run the 72 Hz check. If editing the source is needed, recover the editable Blender checkpoint separately; the Unity scene does not establish its recovery. No changes to the checked scene.
+
+## Third-party palm: verified bytes, not a mass-planting choice
+
+[Quaternius Palm](https://poly.pizza/m/A6cKJYFsIb) lists CC0, $0, no required attribution or restriction on redistribution. Its [served GLB](https://static.poly.pizza/4c17decd-3087-4afe-9611-cfd92cca47cd.glb) is 118,032 bytes, but the mesh has **3,134 triangles**, one material, one 1024×1024 RGB texture and no authored LOD in the file. One RGBA8-sized import with mips would be about 5.33 MiB before platform compression. File inspection is not Unity or Quest verification. Keep existing terrace foliage first; reserve this candidate for an isolated hero-palm comparison only if it fills a specific silhouette gap. No Drive archive or production import.

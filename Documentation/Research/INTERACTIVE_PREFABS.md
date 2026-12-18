@@ -25,3 +25,9 @@ Use one throwable synced rigidbody, one board collider and one child trigger for
 3. Once verified, use a single scorer and a round/throw ID to deduplicate; test re-entry, owner departure, reset and late join. For one match in one room, use **space state**, not cross-overflow world state. [Protected writes](https://altvr.app/docs/javascript-api/scene-api?id=what-quotprotectedquot-means) require the verified role; do not treat public keys or client flags as trusted scores. Use an opt-in manual referee fallback if there is no eligible authority. This is a test protocol, not a verified automated scoreboard.
 
 Cost $0 incremental; no shop prefab, added textures or external Unity package. Production art polygon count and runtime costs not assessed. Test two ordinary visitors before expanding to beach balls, multiplayer scoreboards or timed consumables.
+
+## Soda art available for the native spawner test
+
+[Quaternius Soda](https://poly.pizza/m/IqXSdKUMnY) is $0 and CC0. The [GLB](https://static.poly.pizza/7190956b-a23e-4f35-ba10-c8ffcc6fad1e.glb) original is 27,684 bytes: one mesh, two primitives/materials, **472 triangles**, no texture images. The checksum-matched original and license provenance are in Asset Library / 06 — Interactive Props. It is visual art only: no behavior, collider, liquid or dependency scripts.
+
+In the scratch project use the existing supported GLB import path or a local game-mesh conversion, replace only the spawner's mesh, and verify scale, grip clearance and material appearance. Use a simple collider plus the native capped spawn behavior. A fully populated three-copy trial adds 1,416 mesh triangles before the stationary dispenser if all three props are rendered; two material slots per prop are not two measured draw calls. No device timing, import or aesthetic approval. Do not import an entire food pack just to test the first grab.

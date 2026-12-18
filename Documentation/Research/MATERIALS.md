@@ -10,3 +10,19 @@ Reuse existing sources before shopping. The [reference review](REFERENCE_WORLDS.
 Existing project assets, $0 acquisition and no additional Unity package. Confirm original ownership/redistribution terms before export outside the project or any public binary sharing. The kit manifest records Blender FBX round-trip checks, not Unity import or Quest runtime. Stored PNG size is not GPU memory; calculate from imported settings, format, mips and duplicated variants.
 
 **Next test:** mock up one short run of rounded bamboo flooring with the existing golden map. Reuse one shared material and reserve actual rope geometry for near-view lashings; test the existing lower mesh levels from the deck sightline. Put heartwood and lava swatches under the same light and compare base color alone versus base plus normals in the pinned SDK. Don't expand to production scenes until visitor screenshots and Quest frame timing confirm whether the extra detail is justified.
+
+## Android texture trial: share tiling maps before building an atlas
+
+The [Creator SDK Android texture guidance](https://altvr.app/docs/reference/performance) flags textures over 2048 and large uncompressed imports. Start with the exact archived/verified existing maps, not a duplicate 2K atlas. These are **estimated GPU block payloads** with full mip chains, using [Unity's format reference](https://docs.unity.com/en-us/engine/6000.3/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference); each mip is rounded up to whole 16-byte blocks. No CPU duplication, padding, import fallback or residency accounting is included.
+
+| Existing map size | RGBA8 | ASTC 4×4 | ASTC 6×6 | ASTC 8×8 |
+| --- | ---: | ---: | ---: | ---: |
+| 512² golden bamboo | 1.33 MiB | 0.33 MiB | 0.15 MiB | 0.08 MiB |
+| 1024² base color or normal | 5.33 MiB | 1.33 MiB | 0.60 MiB | 0.33 MiB |
+| 2048² comparison atlas | 21.33 MiB | 5.33 MiB | 2.38 MiB | 1.33 MiB |
+
+1. Test Android ASTC 6×6 on the existing 512² golden bamboo and 1024² heartwood/lava base colors. Keep the normal importer type and no color-space reinterpretation; try 4×4 only where a 6×6 normal shows artifacts in a grazing view. On materials that still read well at night, compare removing the normal entirely. Inspect the resolved Android format after import and verify exported appearance; do not assume effective texture residency or equal results in Windows.
+2. Keep **repeat-UV bamboo planks** on a shared tiling material. A standard atlas using remapped UVs does not tile each subrectangle the way a stand-alone repeating texture does. Likewise, a single 2048² atlas at 6×6 can cost more than two existing 1024² maps at the same format. Pooling atlassed and standalone copies defeats the goal.
+3. If draw submissions are the measured problem, trial a padded atlas only for compatible **non-tiling** details (for example lashing trim), with mip-safe border extrusion and matching UV remap for any normal map. Do not replace baked lightmap UVs while changing base-color UVs. Compare the deck reveal and near handrail for mip bleed, grain direction, repeat seams, memory and GPU time. Keep the shared-material un-atlased version if it already meets the route budget.
+
+Existing assets only, $0 incremental and no additional Unity package. Asset geometry unchanged. Pixel sizes and format estimates are verified separately from headset cost. No atlas or Android override was changed in production.

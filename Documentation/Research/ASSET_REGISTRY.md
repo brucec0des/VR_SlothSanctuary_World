@@ -33,3 +33,4 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 
 - [Quaternius Soda](https://poly.pizza/m/IqXSdKUMnY), $0, CC0, verified GLB 2.0: 472 triangles, two materials, no texture images. Archived in 06 — Interactive Props with provenance. [Native spawner pairing](INTERACTIVE_PREFABS.md); Unity and Quest tests remain.
 - [Quaternius Palm](https://poly.pizza/m/A6cKJYFsIb), $0, CC0: verified 3,134 triangles, one 1024×1024 texture, no authored LOD in the download. [Not for repeat planting](VEGETATION.md); no archive.
+- [Big Branching Fire #3](https://bigsoundbank.com/big-branching-fire-3-s0989.html), Joseph Sardin, $0 CC0. 12,291,362-byte original mono WAV with source provenance archived in 04 — Environmental Audio; WAV SHA-256 `a4c0b318fba2547ec794b9798b7962a4d72fa40bcf94eac5e1f24cf853b68c44`. [Spatial emitter audition](ENVIRONMENTAL_AUDIO.md); no Quest test.

@@ -11,12 +11,12 @@
 
 - Reviewed all 50 available reference images, recording only observable cues and testable recommendations. [Reference review](REFERENCE_WORLDS.md).
 - Verified checked-in foliage counts and isolated scene reuse; recorded material starts for the bamboo floor, timber and stone. Ruled out depth/opaque-buffer-dependent water for Quest. Documented compatible native material/culling tests without editing the project. [Materials](MATERIALS.md).
-- **Skyboxes:** two original 2K CC0 forest HDRIs and Blue Nebulae 1 PNG master, plus a verified 2K night-sky derivative. **Environmental Audio:** two mono waterfall originals, a public-domain rainforest daytime fallback and a mono CC0 campfire original. **Interactive Props:** CC0 soda and Kenney coconut/cocktail GLBs; CC BY 3.0 popcorn and beach-ball originals with attribution. Original checksums and provenance are recorded; no restricted binaries in Git. [Asset registry](ASSET_REGISTRY.md).
+- **Skyboxes:** two original 2K CC0 forest HDRIs and Blue Nebulae 1 PNG master, plus a verified 2K night-sky derivative. **Environmental Audio:** two mono waterfall originals, a public-domain rainforest daytime fallback and a mono CC0 campfire original, plus a CC BY 3.0 insect-only temporary nighttime layer. **Interactive Props:** CC0 soda and Kenney coconut/cocktail GLBs; CC BY 3.0 popcorn and beach-ball originals with attribution. Original checksums and provenance are recorded; no restricted binaries in Git. [Asset registry](ASSET_REGISTRY.md).
 - Source verified but not archived: dense 3,134-triangle palm unsuitable for bulk planting; two evaluated water packs not selected; preferred night Ecuador WAV behind publisher login. No verified complete compatible bartender prefab.
 
 ## Current, next and blocked
 
-- **Current:** separate device-verifiable methods from untested assumptions; verify lean alternatives for night ambience, cinema props and umbrella drink; the beach ball is ready for import and native grip testing. Continue using archives and earlier approved assets before new modeling.
+- **Current:** separate device-verifiable methods from untested assumptions; verify tropical alternatives beyond the temporary night ambience, cinema props and umbrella drink; the beach ball is ready for import and native grip testing. Continue using archives and earlier approved assets before new modeling.
 - **Next:** private isolated export of the unchanged baseline, one Quest pass, then an approved two-visitor test. Confirm the supported project artwork crop/upload requirements in the actual editor and recover editable foliage source only if changes are needed.
 - **Open:** Headset timing and ordinary-visitor behavior are not proven, exact artwork format/dimensions remain unverified, and the original Ecuador WAV requires an authorized session. Keep the release audience and original Drive files private unless explicitly approved. No production changes.
 

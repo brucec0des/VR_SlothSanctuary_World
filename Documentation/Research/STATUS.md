@@ -16,8 +16,8 @@
 
 ## Current, next and blocked
 
-- **Current:** separate device-verifiable methods from untested assumptions; run the queued living-tree overlay research in parallel with tropical alternatives beyond the temporary night ambience, cinema props and umbrella drink; the beach ball is ready for import and native grip testing. Continue using archives and earlier approved assets before new modeling.
+- **Current:** separate device-verifiable methods from untested assumptions; qualify the documented living-tree overlay and native proximity-media trial; continue looking for existing darts and tropical alternatives beyond the temporary night ambience, cinema props and umbrella drink; the beach ball is ready for import and native grip testing. Continue using archives and earlier approved assets before new modeling.
 - **Next:** private isolated export of the unchanged baseline, one Quest pass, then an approved two-visitor test. Confirm the supported project artwork crop/upload requirements in the actual editor and recover editable foliage source only if changes are needed.
-- **Open:** Headset timing and ordinary-visitor behavior are not proven, exact artwork format/dimensions remain unverified, and the original Ecuador WAV requires an authorized session. Keep the release audience and original Drive files private unless explicitly approved. Euphoria figures are owner-reported directory values, not measured device evidence. No production changes.
+- **Open:** Headset timing and ordinary-visitor behavior are not proven, exact artwork format/dimensions, video pause/seek and YouTube visitor playback remain unverified, and the original Ecuador WAV requires an authorized session. Keep the release audience and original Drive files private unless explicitly approved. Euphoria figures are owner-reported directory values, not measured device evidence. No production changes.
 
 **Latest research commit:** [Research branch history](https://github.com/brucec0des/VR_SlothSanctuary_World/commits/research/dot/) · [Review PR #1](https://github.com/brucec0des/VR_SlothSanctuary_World/pull/1).

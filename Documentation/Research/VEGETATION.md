@@ -66,3 +66,9 @@ One model has roughly the authored LOD0 triangle count of the entire Grove_15 ce
 3. Keep cells separate so a ridge can hide one without forcing the rest into the draw. If results point to foliage GPU cost, vary one local coverage/density or LOD setting at a time, not draw grouping and textures simultaneously.
 
 Source assembly verified; the installed Unity import and visitor client are not measured. No asset, package, license or spend added.
+
+## If an alpha-cutout leaf thins with distance, test coverage separately from LOD
+
+[Unity 6000.3 importer coverage](https://docs.unity.com/en-us/engine/6000.3/script-reference/unityeditor/textureimportersettings/mipmapspreservecoverage) rescales alpha in generated mips. Use it only for an existing cutout foliage texture that demonstrably loses thin leaf edges with distance. Match **Alpha Cutoff Value** in the importer to the actual material's alpha-test threshold; don't apply this to smooth blended steam, emissive glow, or the opaque atlas. Inspect mip levels and atlas seams first: if whole tiles disappear at exactly one distance, examine the authored mesh LOD before changing textures.
+
+Compare one isolated cutout with identical renderer, fixed LOD during diagnosis, same ASTC setting/mip dimensions, same threshold and camera route, coverage off/on. Then restore the LOD group and recheck from both eyes on Quest (edge loss, popping, leaf shadow and neighboring atlas bleed). Same mesh and texture format imply no triangle/count or nominal full mip payload change; extra surviving pixels can increase shading, so this is a quality option, not a speedup. Keep it only if it fixes visible loss without an unacceptable frame-time cost. No new third-party files, package or cost; native Builder acceptance and headset behavior unmeasured.

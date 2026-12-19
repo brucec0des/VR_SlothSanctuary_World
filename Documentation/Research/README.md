@@ -8,6 +8,8 @@ For the first device pass, follow the [isolated Builder and visitor QA sequence]
 
 ## First build handoff
 
+[Historical Android and Windows platform reports succeeded](PUBLICATION.md#historical-platform-reports-succeeded-the-final-package-still-needs-a-matched-revision), but the existing final package predates both reports. Verify the current scene and rebuild locally with upload off. Do **not** run the [water preset or capture tools](WATER_AND_PARTICLES.md#the-built-in-water-presets-save-the-scene-and-can-rebake-textures) before the unchanged baseline: they save scene and asset changes.
+
 The next decision is whether the **unchanged isolated terrace** exports and runs well enough to add any feature. Don't wait for the asset queue or build the other rooms to answer it.
 
 | Gate | Do now | If it fails |

@@ -167,3 +167,17 @@ Two openly available candidates do not replace the archived wetland bed:
 Start with the [publisher preview for Clip001](https://zenodo.org/records/7591959/preview/Clip001_BCI.wav?include_deleted=0). If the web player fails or streams the entire WAV, use at most [that single publisher original](https://zenodo.org/records/7591959/files/Clip001_BCI.wav?download=1), **115,195,904 bytes**; publisher MD5 `4b79592ba90d3f84a0c1430b002fce04`. Don't download the 3.1 GB collection. If one 25–35 s stretch has a pleasant low-density rhythm, verify source bytes, name the derivative with the clip/time range, trim/crossfade and test at 48 kHz or lower before creating the Android Vorbis import. A 30 s mono float PCM at 48 kHz is about **5.49 MiB** before overhead; the compressed runtime and CPU costs are unmeasured. Compare one quiet 2D ambience bed at a time under the same waterfall and visitor voice settings.
 
 The open originals are a usable route to a regionally appropriate choice if the Osa/Ecuador sources stay gated, not a reason to delay the unchanged export or replace the already archived wetland control before audition. Actual preview listening, WAV download/checksum, Drive duplicate/audience check, loop creation, pinned SDK import and Quest playback are **not yet completed**. No asset archived, package purchased, mesh or texture required.
+
+## Resample outside Unity before the Android Vorbis import
+
+The [pinned Unity 6000.3 Audio Clip settings](https://docs.unity3d.com/6000.3/Documentation/Manual/class-AudioClip.html) document automatic/manual sample-rate reduction for **PCM and ADPCM**. Do not assume the Android Vorbis quality slider converts a 96 kHz source to 48 kHz. Retain the untouched publisher WAV outside Unity; create a distinctly named 48 kHz mono PCM editing derivative, close the loop seam in that derivative, verify its header, and import only the derivative. For a 30 s mono file this halves the raw sample count, from 2.88 million to 1.44 million; it does not predict the compressed payload or Quest memory savings.
+
+```sh
+# Illustrative offset; choose an actual offset after audition.
+ffmpeg -ss 3 -i Clip001_BCI.wav -t 30 -ac 1 -ar 48000 -c:a pcm_s16le Clip001_BCI_003s_30s_48k.wav
+ffprobe -v error -show_entries stream=codec_name,sample_rate,channels,duration -of default=nw=1 Clip001_BCI_003s_30s_48k.wav
+```
+
+These commands produced a 30 s, 48,000 Hz mono PCM file in a **synthetic-input smoke test**, not from the publisher recording. A capped byte-range request for the opening of the publisher WAV timed out from the research environment; playback, source checksum, and Drive archive are not verified. This does not establish publisher unavailability.
+
+Select **Android override → Vorbis → Compressed In Memory** for the short ambience bed, in line with the [Creator performance guidance](https://altvr.app/docs/reference/performance). Streaming here means reading a packaged clip from disk and has a separate decoder/overhead; it is not the same as using a remote audio URL. If playback starts late for the visitor, distinguish load latency from a gap at the loop seam before trimming again. Check the shorter derivative against the archived control, not layered with it. No extra dependency, asset purchase, geometry, or texture. Keep the wetland control and unchanged export gate intact; the actual recording, SDK import, and performance remain untested.

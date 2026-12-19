@@ -48,3 +48,9 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 - [Water Bubble #2](https://bigsoundbank.com/water-bubble-2-s0183.html), Joseph Sardin, $0 CC0. Verified original mono WAV (1,617,510 bytes, 18.327 s, 44.1 kHz, 16-bit) and provenance in 04 — Environmental Audio. [Short-range hot tub audition](ENVIRONMENTAL_AUDIO.md#hot-tub-one-short-range-bubble-emitter-independent-of-the-waterfall); studio foley, no headset or seamless-loop validation.
 
 - [Caustic textures](https://opengameart.org/content/caustic-textures), Calinou (submitter), $0 CC0. Checksum-verified 770,889-byte ZIP with 32 grayscale PNGs (256²) and provenance in 02 — Materials & Textures. [One shallow-basin patch first](WATER_AND_PARTICLES.md#pool-caustics-one-texture-only-patch-before-a-flipbook); no atlas, export or device result.
+
+### Screaming Piha (daytime accent)
+
+- **Source:** [Félix Blume, Gran Sabana](https://commons.wikimedia.org/wiki/File:Lipaugus_vociferans_singing_and_whistling.ogg); CC0 1.0, $0; retain provenance.
+- **Archive:** Asset Library / 04 — Environmental Audio, `Felix-Blume-Screaming-Piha-Commons.ogg`, plus adjacent provenance. Drive checksum matched `25418aa2b0ec6da83c7b14216186f9cc066fe712f4cfa42c34338f7f08713564`. No binary in Git.
+- **Specs and next step:** stereo Vorbis 44.1 kHz, 120.000726 s, 1,266,157 bytes; choose one short mono spatial accent. [Implementation and verification limits](ENVIRONMENTAL_AUDIO.md#daytime-accent-screaming-piha-from-gran-sabana).

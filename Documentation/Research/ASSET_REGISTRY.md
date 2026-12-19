@@ -56,3 +56,7 @@ Free, [Poly Haven asset license](https://polyhaven.com/license): CC0, redistribu
 - **Specs and next step:** stereo Vorbis 44.1 kHz, 120.000726 s, 1,266,157 bytes; choose one short mono spatial accent. [Implementation and verification limits](ENVIRONMENTAL_AUDIO.md#daytime-accent-screaming-piha-from-gran-sabana).
 
 - **Static cinema car:** [Kay Lousberg hatchback](https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/tree/63976910ca04d16f0fc531b9c614244be8128713), $0 [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Preserved publisher Unity FBX, original glTF/BIN/1024² atlas and license in a contents-verified 68,166-byte ZIP under `06 — Interactive Props` plus separate provenance. Archive SHA-256 `4c0fb520bd53fea90858a8ff17b5649ac7ca9ae04cfaa5146153b4e0d430157b`; Drive checksum and authorized owner-only folder verified. Keep the private Drive links out of Git; the pinned publisher URL is the public fallback. [Static use and metrics](INTERACTIVE_PREFABS.md#one-static-drive-in-silhouette-if-needed).
+
+### Panama night canopy — candidate only, no archive
+
+[Symes et al. canopy soundscapes](https://doi.org/10.5061/dryad.zw3r2288b), [CC0 repository record](https://zenodo.org/api/records/7591959), $0. Start with one 115.2 MB mono WAV, not the entire dataset; [source and audition gate](ENVIRONMENTAL_AUDIO.md#panama-canopy-a-license-verified-original-route-without-an-account). Provenance and publisher file metadata verified; bytes, listening fit, Builder and Quest not verified. No Drive file or new dependency.

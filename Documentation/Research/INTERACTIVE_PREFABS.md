@@ -16,6 +16,12 @@ Use the SDK's built-in [Spawner Object](https://altvr.app/docs/components/specia
 
 Cost: $0 incremental; no extra package. Geometry/texture and redistribution depend on the chosen art; use existing assets with verified rights. Expect dynamic physics and bandwidth to rise with live copies; no device measurements. Official resources point to built-in samples and a community channel, but no compatible, redistributable complete bartender prefab was established.
 
+### Keep pickup identity separate from drink state
+
+[Creator SDK object IDs](https://altvr.app/docs/multiplayer/overview?id=where-ids-come-from) distinguish a saved scene ID from the server ID assigned to a spawned copy. The first grab can briefly show a local temporary ID; script `networkId` also does not read back the ID an object was given in the editor. Do not use the dispenser ID, prop mesh name, child path, or that temporary ID as a shared drink-order key. For the initial test, keep copies cosmetic and qualify a separate **single scene-authored cup with a saved ID** for the first shared drink state. This avoids assuming the pinned wrapper reliably exposes the moment that a spawned copy receives its final ID.
+
+In the next isolated two-client bar test, grab the same dispenser nearly simultaneously, hand one resulting copy to the other visitor, then leave and rejoin. Keep the shell and straw as visuals of one synced root; the [spawner docs](https://altvr.app/docs/components/special?id=spawnerobject) say child Synced Objects are stripped from its clones. Record whether both visitors end up seeing the same two copies and that each follows the right holder. Do not attach an inventory, serving count or shared consumption marker until identity and lifecycle pass. $0, existing art/prefab only, no new textures or runtime measurements. Published API behavior, pinned Builder and visitor behavior untested.
+
 ## Cornhole: prove prop contact before shared scoring
 
 Use one throwable synced rigidbody, one board collider and one child trigger for the hole. The [official ColliderEvents docs](https://altvr.app/docs/components/physics?id=colliderevents) distinguish object events from player-only scene contact events and require at least one Rigidbody. Start with the **hole object's** `trigger-enter` and only log a known bag ID; do not increment a score from the scene-wide player contact or every client's local simulation.
@@ -77,6 +83,12 @@ If the panel is available, use two editor players on one saved scratch scene, en
 3. Have Player 2 select **Rejoin** during a nonzero turn. Confirm that scores and the active turn come from saved state rather than replaying old one-shots, then test owner-departure handling with the supported join/leave controls only where it models the behavior. `user-leaving` does not fire in this relay, and the relay has no real network delay or voice. Treat actual departure, permissions in the published room, controller grabs, comfort and Quest costs as headset/visitor checks.
 
 Source-verified test method; no installation, asset, texture, or paid dependency acquired, and no editor or Quest results. If the installed panel is absent, use synthetic logic tests for score and reset, then leave transfer and live authorization to the approved two-visitor test rather than updating the pinned SDK.
+
+### Use the collider material that actually supports bounce
+
+The [Creator SDK physics reference](https://altvr.app/docs/components/physics?id=physicsmaterial) documents two similarly named components. `BS.PhysicMaterial` is a friction-only helper; `BS.PhysicsMaterial` supports bounciness and combine rules. Add the proper sphere collider for the beach ball, or one simple convex collider for a cornhole bag, **before** assigning either material. Otherwise the helper can generate a convex Mesh Collider from the render mesh, making the intended simple-shape test invalid. Verify the installed component exposes the expected controls before running the trial.
+
+Keep one ball, one bag and one fixed board. First capture one shoulder-height ball drop and one hand-height bag drop with default materials; then change only the intended material on one prop, keeping the board/floor unchanged. Explicitly compare bounce against the paired surface rather than expecting one object's bounciness to dictate the result. Watch from the owner and remote visitor: [non-owners follow the simulated owner's copy](https://altvr.app/docs/multiplayer/overview?id=how-it-moves), so a remote visual bounce alone doesn't establish local collision events for scoring. Keep the hole trigger/contact test separate from bounce or friction tuning. No new packages or art, no runtime physics/performance result.
 
 ## Playable darts: qualify one native board before committing to 301
 
